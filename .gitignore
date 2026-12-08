@@ -1,0 +1,7 @@
+# Exclude personal API keys
+**/deepseek_key.txt
+deepseek_key.txt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
