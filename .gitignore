@@ -1,0 +1,18 @@
+# Exclude personal API keys
+**/deepseek_key.txt
+deepseek_key.txt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Do not publish original manuscripts, full-text exports or local search indexes.
+*.[dD][oO][cC]
+/doc_text*.txt
+/extracted.txt
+/archive/data/huangbinhong_simplified.txt
+/archive/data/paras_with_pages.txt
+/archive/**/graphrag/index/
+/数字黄宾虹/data/00_source/
+/数字黄宾虹/数字黄宾虹展厅.html
+/.edge-*/
