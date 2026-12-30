@@ -1,0 +1,593 @@
+"""Task 1.9.7: build the frozen 29-requirement acceptance registry."""
+
+import sys
+
+sys.dont_write_bytecode = True
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+REGISTRY_PATH = "tests/registry.json"
+VIEWPORTS = ("1440x900", "1100x800")
+BROWSER_SUITE = "tests/browser_suite.py:run_views"
+ENTRY_FIELDS = (
+    "check_id",
+    "req_id",
+    "prd_id",
+    "ac_id",
+    "owner",
+    "function",
+    "inputs",
+    "expected",
+    "dependencies",
+    "viewport",
+    "kind",
+)
+
+PRIMARY = (
+    {
+        "num": 1,
+        "owner": "项目负责人",
+        "function": "tests/batch.py:delivery",
+        "kind": "integration",
+        "sources": ("S1.5",),
+        "artifacts": ("checkpoints/C5/current/manifest.json", "web/index.html",
+                      "indexes/manifest.json", "tests/results/<candidate>/registered.json"),
+        "expected": "C5 manifest, entry, chronicle, knowledge graph, offline index and five-layer results are co-versioned and traceable; missing index, broken link or version mix fails.",
+        "dependencies": tuple(f"AC-{n:02d}" for n in range(2, 30)),
+        "viewport": (),
+    },
+    {
+        "num": 2,
+        "owner": "规格负责人",
+        "function": "tests/test_data_cases.py:D.provenance",
+        "kind": "functional",
+        "sources": ("S1.5",),
+        "artifacts": ("data/hbh_events_raw.json", "data/hbh_density.json",
+                      "data/art_history_cards.json"),
+        "expected": "Single chronicle main source; events, statistics and derived fields trace to page/offset/rule; external summary cards say 画史一般认为 and never become chronicle facts.",
+        "dependencies": ("AC-05",),
+        "viewport": (),
+    },
+    {
+        "num": 3,
+        "owner": "数据与资源负责人",
+        "function": "tests/test_data_cases.py:D.inputs",
+        "kind": "integration",
+        "sources": ("S1.8", "S1.9", "S1.307"),
+        "artifacts": ("raw_data/黄賓虹年譜黄賓虹年譜1.doc", "assets/manifest.json"),
+        "expected": "DOC measured 2.52 MB, about 637 pages, saved 638, 1865-1955 91 years; six asset zones local, decoded and authorized; external image host, CDN font, white block and broken image all zero.",
+        "dependencies": ("AC-05",),
+        "viewport": (),
+    },
+    {
+        "num": 4,
+        "owner": "项目负责人",
+        "function": "audit/gates.py:gates",
+        "kind": "integration",
+        "sources": ("S1.12", "S1.13", "S1.14", "S1.15", "S1.307", "S2.6"),
+        "artifacts": ("changes/digital-huangbinhong/design.md",
+                      "changes/digital-huangbinhong/prototype/index.html"),
+        "expected": "C1-C6 order, 74 task cards, file/function/command dependencies, independent reviewers, prototype confirmation gate and atomic activate/restore pass; fabricated, skipped or unordered evidence fails.",
+        "dependencies": ("AC-25", "AC-26", "AC-27"),
+        "viewport": (),
+    },
+    {
+        "num": 5,
+        "owner": "数据负责人",
+        "function": "tests/test_data_cases.py:D.pipeline",
+        "kind": "nonfunctional",
+        "sources": ("S1.21", "S1.307", "S2.6"),
+        "artifacts": ("pipeline/", "scripts/", "tests/test_data_cases.py"),
+        "expected": "Nine dependencies import; Python pipeline emits every table, graph and index; generated text has no BOM, replacement or double question mark; external text is read with utf-8-sig.",
+        "dependencies": (),
+        "viewport": (),
+    },
+    {
+        "num": 6,
+        "owner": "文本工程负责人",
+        "function": "tests/test_data_cases.py:D.pages_dates",
+        "kind": "functional",
+        "sources": ("S1.24", "S1.25", "S1.26", "S1.27", "S1.28", "S1.29",
+                    "S1.30", "S1.307", "S2.6"),
+        "artifacts": ("data/paras_with_pages.txt", "data/page_boundaries.json",
+                      "data/huangbinhong_simplified.txt", "data/hbh_events_raw.json"),
+        "expected": "Page ranges round-trip and anchors match; chronology years 1865-1955 are monotonic, glued year headers split, date precision retained; 1955-09-15 addendum for 1948 is posthumous and outside trajectory.",
+        "dependencies": ("AC-05",),
+        "viewport": (),
+    },
+    {
+        "num": 7,
+        "owner": "文本工程负责人",
+        "function": "tests/test_data_cases.py:D.sources",
+        "kind": "functional",
+        "sources": ("S1.33", "S1.34", "S1.35", "S1.36", "S1.37", "S1.38"),
+        "artifacts": ("data/hbh_events_raw.json", "data/hbh_source_layer.json",
+                      "data/hbh_knowledge_graph.json"),
+        "expected": "Five-level short-circuit source classification with confidence 0.95/0.90/0.90/0.85/0.60-0.85/0.60; first-eight-char modest words, 50/51 and 150/151 first-person boundaries; source layer and graph sources agree by event key.",
+        "dependencies": ("AC-06",),
+        "viewport": (),
+    },
+    {
+        "num": 8,
+        "owner": "人物数据负责人",
+        "function": "tests/test_data_cases.py:D.people",
+        "kind": "functional",
+        "sources": ("S1.41", "S1.42", "S1.43", "S1.44", "S1.46", "S1.47",
+                    "S1.48", "S1.50", "S1.51"),
+        "artifacts": ("data/alias_map.json", "data/hbh_persons.json",
+                      "data/hbh_interactions.json", "config/circles.json"),
+        "expected": "Zero alias collisions, longest non-overlap matching, birth filter, scholar-source exclusion, style-only exclusion, 11 interaction classes and other<=15%; mentions and interactions are independently recounted with 40-year/5-mention companion and peak-year tie rules.",
+        "dependencies": ("AC-07",),
+        "viewport": (),
+    },
+    {
+        "num": 9,
+        "owner": "地理数据负责人",
+        "function": "tests/test_data_cases.py:D.places",
+        "kind": "functional",
+        "sources": ("S1.54", "S1.55", "S1.56", "S1.57", "S1.58", "S1.59",
+                    "S1.60"),
+        "artifacts": ("data/places.json", "data/hbh_locations.json",
+                      "data/hbh_residences.json"),
+        "expected": "Old place names merge; coordinates within China bounds; residence/travel/communication/indirect title semantics separated; scenic-only residences become verified travel; four non-overlapping residence periods cover 91 years and daily/annual anchors without fake January dates.",
+        "dependencies": ("AC-06",),
+        "viewport": (),
+    },
+    {
+        "num": 10,
+        "owner": "主题数据负责人",
+        "function": "tests/test_data_cases.py:D.themes",
+        "kind": "functional",
+        "sources": ("S1.64", "S1.66", "S1.67", "S1.68", "S1.69", "S1.70",
+                    "S1.71", "S1.72", "S1.73"),
+        "artifacts": ("data/hbh_topics.json", "data/hbh_creations.json",
+                      "data/hbh_density.json", "audit/results/health_candidates.json"),
+        "expected": "15 topics exclusive with other, 1:1 with events; false triggers for 民国, schools, 石函/百函/函谷 excluded; health candidates fully reviewed with subject checks; six creation actions and subjects; yearly/monthly density and 5-year silence baseline pass.",
+        "dependencies": ("AC-07",),
+        "viewport": (),
+    },
+    {
+        "num": 11,
+        "owner": "图谱负责人",
+        "function": "tests/test_data_cases.py:D.graph",
+        "kind": "functional",
+        "sources": ("S1.76", "S1.77", "S1.79", "S1.80", "S1.81", "S1.82",
+                    "S1.83", "S2.6"),
+        "artifacts": ("data/hbh_knowledge_graph.json", "audit/results/rejected_edges.json"),
+        "expected": "Six node kinds, 7/9/20/5 concepts, nine directed edge types with seven fields and evidence; emotional edges only confirmed HBH self-written; no title-only travel; strict teacher/gift/exhibit/mourn rules; unique keys, existing typed endpoints, no dangling or empty endpoints.",
+        "dependencies": ("AC-07", "AC-08", "AC-09", "AC-10"),
+        "viewport": (),
+    },
+    {
+        "num": 12,
+        "owner": "前端负责人",
+        "function": "tests/browser_suite.py:W.shell",
+        "kind": "ui",
+        "sources": ("S1.102", "S1.109"),
+        "artifacts": ("web/index.html", "web/paper.css", "web/app.js"),
+        "expected": "Single local entry has exactly five position:fixed inset:0 isolated screens; shared navigation and hash stay bidirectionally synchronized with one active item; hidden layers ignore input and shared state agrees.",
+        "dependencies": ("AC-03",),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 13,
+        "owner": "视觉负责人",
+        "function": "tests/browser_suite.py:W.tokens",
+        "kind": "ui",
+        "sources": ("S1.91", "S1.92", "S1.93", "S1.95", "S1.96", "S1.97",
+                    "S1.98", "S1.99", "S2.4"),
+        "artifacts": ("web/paper.css", "web/index.html"),
+        "expected": "Computed paper, ink, cinnabar, mineral and six-circle colors, three font stacks, warm radial paper grain, 7/95 degree lines, inline fractalNoise 0.82 multiply, zero external texture and native SVG/Canvas with forbidden themes absent.",
+        "dependencies": ("AC-12",),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 14,
+        "owner": "前端负责人",
+        "function": "tests/browser_suite.py:W.navigation",
+        "kind": "ui",
+        "sources": ("S1.102", "S1.103", "S1.104", "S1.105", "S1.106",
+                    "S1.107", "S1.108", "S1.109", "S1.110", "S1.111",
+                    "S1.112", "S3.1"),
+        "artifacts": ("web/index.html", "web/app.js", "web/store.js",
+                      "web/data/life_journey.js", "web/data/hbh_overview_data.js",
+                      "web/data/hbh_custom_labels.js", "web/data/hbh_atlas_data.js",
+                      "web/data/hbh_river_data.js", "web/data/hbh_brush_data.js"),
+        "expected": "Five fixed layers and six external data scripts load once with no inline duplicate; lazy init, hash sync, map rAF sleep/resume, atlas replay, debounced resize; 64px top reveal, 2.2s timers, Alt+Tab and real bracket cycling with three edit-state negatives.",
+        "dependencies": ("AC-12",),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 15,
+        "owner": "交互负责人",
+        "function": "tests/browser_suite.py:W.screens",
+        "kind": "ui",
+        "sources": ("S1.277",),
+        "artifacts": ("web/index.html", "tests/browser_suite.py"),
+        "expected": "Both viewports run the same single Playwright suite and register ten candidate/viewport/screen groups covering B02-B08 with controlled clock frames and independent assertions.",
+        "dependencies": ("AC-12", "AC-13", "AC-14"),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 16,
+        "owner": "卷首实现负责人",
+        "function": "tests/browser_suite.py:W.prologue",
+        "kind": "ui",
+        "sources": ("S1.119", "S1.120", "S1.121", "S1.122", "S1.123",
+                    "S1.124", "S1.125", "S1.126", "S1.127", "S1.128",
+                    "S1.129", "S2.4"),
+        "artifacts": ("web/index.html", "web/screens/prologue.js"),
+        "expected": "Four-width 2/2/2/1 layout, 1118 zoom base, 66 gap, portrait and seals, eight staggered text layers, all copy and timings, no clipping, button and Enter both enter #map.",
+        "dependencies": ("AC-12",),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 17,
+        "owner": "舆图实现负责人",
+        "function": "tests/browser_suite.py:W.map",
+        "kind": "ui",
+        "sources": ("S1.132", "S1.134", "S1.135", "S1.136", "S1.137",
+                    "S1.138", "S1.141", "S1.142", "S1.144", "S1.145",
+                    "S1.148", "S1.150", "S1.151", "S1.153", "S1.154",
+                    "S1.157", "S1.158", "S1.159", "S1.160", "S1.163",
+                    "S1.165", "S1.166", "S1.167", "S1.168"),
+        "artifacts": ("web/index.html", "web/screens/map.js",
+                      "web/screens/map_clock.js", "web/screens/map_routes.js",
+                      "web/screens/map_notes.js", "web/data/life_journey.js"),
+        "expected": "Full-bleed 2400x1400 map, 29 canonical cities with 12 important, four permanent migration routes, 3000ms intro hold, weighted year timing and OFFS, camera and zoom bounds, pause click/drag years, city history, keyboard scroll, notes, 0.8px leaders and sleep/resume.",
+        "dependencies": ("AC-12",),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 18,
+        "owner": "山水实现负责人",
+        "function": "tests/browser_suite.py:W.atlas",
+        "kind": "ui",
+        "sources": ("S1.170", "S1.171", "S1.173", "S1.174", "S1.175",
+                    "S1.177", "S1.178", "S1.179", "S1.181", "S1.182",
+                    "S1.183"),
+        "artifacts": ("web/index.html", "web/screens/atlas.js",
+                      "web/screens/atlas_trail.js", "web/data/hbh_atlas_data.js"),
+        "expected": "18 vertical plaque anchors and Catmull-Rom trail, 16.5s journey with six 1.6s stops, hide/show/replay and 0.22 modal dimming; eight dense categories, 212 independent artworks, key works 6x3 and fan masks; place/category/single/scroll viewers without broken images.",
+        "dependencies": ("AC-12",),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 19,
+        "owner": "交游实现负责人",
+        "function": "tests/browser_suite.py:W.river",
+        "kind": "ui",
+        "sources": ("S1.186", "S1.188", "S1.189", "S1.190", "S1.191",
+                    "S1.192", "S1.194", "S1.195", "S1.197", "S1.198",
+                    "S1.199"),
+        "artifacts": ("web/index.html", "web/screens/river.js",
+                      "web/screens/river_layout.js", "web/screens/lifelines.js",
+                      "web/data/hbh_river_data.js"),
+        "expected": "Six inside-out bands, 295 verified dots and 12 non-overlapping cards, filters and three-state dossier with real counts; 48-row lifeline gantt with three badges, Zhang Shanzi spotlight dims 47 rows to 0.16; proportional Sankey and hover; no invented facts.",
+        "dependencies": ("AC-12",),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 20,
+        "owner": "笔墨实现负责人",
+        "function": "tests/browser_suite.py:W.brush",
+        "kind": "ui",
+        "sources": ("S1.202", "S1.204", "S1.205", "S1.206", "S1.207",
+                    "S1.208", "S1.209", "S1.210", "S1.211", "S1.212",
+                    "S1.213", "S2.4"),
+        "artifacts": ("web/index.html", "web/screens/brush.js",
+                      "web/screens/ink.js", "web/data/hbh_brush_data.js"),
+        "expected": "Six-column three-row screen with desktop scrollHeight<=900, five brush SVGs, ink slider 1/6/12 monotone luminance and copy ranges, compare hover linkage, seven hotspots, five timeline nodes keyboard and click, no image warning.",
+        "dependencies": ("AC-12",),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 21,
+        "owner": "问答负责人",
+        "function": "tests/browser_suite.py:W.offline",
+        "kind": "integration",
+        "sources": ("S1.220", "S1.223"),
+        "artifacts": ("web/index.html", "web/assistant.js", "service/entry.py",
+                      "service/api.py"),
+        "expected": "Fixed 100000 assistant layer over real E/A services; same-origin health/ask only, strict Origin/Host and 65536/65537 byte limits, offline evidence answer without key, API shutdown degradation without white screen or uncaught error.",
+        "dependencies": ("AC-12",),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 22,
+        "owner": "问答界面负责人",
+        "function": "tests/browser_suite.py:W.assistant",
+        "kind": "ui",
+        "sources": ("S1.220", "S1.221", "S1.222", "S1.223"),
+        "artifacts": ("web/index.html", "web/assistant.js", "web/store.js"),
+        "expected": "152px pixel portrait, 4px click/drag threshold and clamping, 344x476 dialog kept inside viewport, six-round history, colored entity badges, Fu Lei and place jumps, priority query takeover and full intro hold on resume.",
+        "dependencies": ("AC-12", "AC-21"),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 23,
+        "owner": "检索负责人",
+        "function": "tests/retrieval_cases.py:evidence",
+        "kind": "functional",
+        "sources": ("S1.226", "S1.227", "S1.228", "S1.229", "S1.230",
+                    "S1.231"),
+        "artifacts": ("indexes/manifest.json", "data/art_history_cards.json",
+                      "retrieval/search.py", "tests/retrieval_cases.py"),
+        "expected": "Offline hybrid retrieval skips the subject, BM25 and local vector each Top-40, RRF k60 Top-30, graph Top-8 and card thresholds 0.58/0.63; triples<=28 and background<=4; every claim has year/age/page evidence, summaries say 画史一般认为, missing evidence is explicit and never fabricated.",
+        "dependencies": ("AC-11",),
+        "viewport": (),
+    },
+    {
+        "num": 24,
+        "owner": "验收负责人",
+        "function": "tests/batch.py:results",
+        "kind": "integration",
+        "sources": ("S1.237",),
+        "artifacts": ("tests/registry.json", "tests/results/<candidate>/registered.json",
+                      "tests/batch.py"),
+        "expected": "Read candidate registry and five-layer actual results; verify inputs, owners, dependencies, viewports and unique result keys; separate failed, missing, stale, blocked and physical pending; rerun only failed/missing/stale and reject any zero-tolerance failure.",
+        "dependencies": ("AC-25", "AC-26", "AC-27", "AC-28", "AC-29"),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 25,
+        "owner": "独立数据核验人",
+        "function": "audit/integrity.py:check_integrity",
+        "kind": "nonfunctional",
+        "sources": ("S1.239", "S1.241", "S1.242", "S1.243", "S1.244",
+                    "S1.245", "S1.246", "S1.247", "S1.248", "S1.249",
+                    "S1.250", "S2.3", "S2.6"),
+        "artifacts": ("audit/integrity.py", "data/", "audit/results/"),
+        "expected": "All ten integrity groups G01-G10 run with every subcount independently zero; missing, empty, unexecuted or undecidable input is never counted as zero and any injected dangling target fails G10.",
+        "dependencies": ("AC-06", "AC-07", "AC-08", "AC-09", "AC-10", "AC-11"),
+        "viewport": (),
+    },
+    {
+        "num": 26,
+        "owner": "独立研究核验人",
+        "function": "audit/independent.py:evaluate_gold",
+        "kind": "nonfunctional",
+        "sources": ("S1.252", "S1.253", "S1.254", "S1.255", "S1.256",
+                    "S1.257", "S1.258", "S1.260", "S1.261", "S1.262",
+                    "S1.264", "S1.265", "S1.266", "S2.6"),
+        "artifacts": ("audit/independent.py", "audit/gold/", "data/"),
+        "expected": "Independent non-extractor gold checks with frozen seeds: five person checks, other<=15%, seven theme false positives<=5%, 150-event five-relation micro-F1>=90%, direction/徒/悼 checks, scholarly zero-edge<=15%, isolated rates and low years explained; zero denominator blocks mandatory metrics.",
+        "dependencies": ("AC-25",),
+        "viewport": (),
+    },
+    {
+        "num": 27,
+        "owner": "集成核验人",
+        "function": "audit/contracts.py:check_contracts",
+        "kind": "integration",
+        "sources": ("S1.270", "S1.271", "S1.272", "S1.273", "S1.274"),
+        "artifacts": ("audit/contracts.py", "web/data/", "data/",
+                      "data/huangbinhong_simplified.txt"),
+        "expected": "Independent disk reload conserves six overview metrics, river years/layers/persons, 91-year journey JSON/JS and city keys, brush quote line evidence, local asset references, decoded rights and zero duplicate dead data.",
+        "dependencies": ("AC-11", "AC-23"),
+        "viewport": (),
+    },
+    {
+        "num": 28,
+        "owner": "自动化测试负责人",
+        "function": "tests/browser_suite.py:W.run_views",
+        "kind": "ui",
+        "sources": ("S1.277", "S1.278", "S1.279", "S1.281", "S1.282",
+                    "S1.283", "S1.284", "S1.285", "S1.286", "S1.287",
+                    "S1.289", "S1.290", "S1.291", "S1.292", "S3.1"),
+        "artifacts": ("tests/browser_suite.py", "web/index.html"),
+        "expected": "One isolated headless Chromium suite loads the real local entry, runs B01-B09 plus V01-V10 first at 1440x900 then 1100x800 with independent scenario reset and linked steps preserved, system interception truthfully recorded and physical limits left pending.",
+        "dependencies": ("AC-12", "AC-13", "AC-14", "AC-15", "AC-16",
+                         "AC-17", "AC-18", "AC-19", "AC-20", "AC-21",
+                         "AC-22"),
+        "viewport": VIEWPORTS,
+    },
+    {
+        "num": 29,
+        "owner": "非编码作者的视觉核验人",
+        "function": "tests/browser_suite.py:W.assert_visual_coverage",
+        "kind": "ui",
+        "sources": ("S1.295", "S1.296", "S1.298", "S1.299", "S1.300",
+                    "S1.301", "S1.302", "S2.4"),
+        "artifacts": ("audit/visual.py", "tests/browser_suite.py",
+                      "tests/results/<candidate>/visual/"),
+        "expected": "Two viewports by ten V states give exactly 20 validated archive keys checked in order; independent geometry, contrast, endpoint, pixel and forbidden checks reject missing narrow V08, duplicate keys, cross-candidate substitution, broken images and visual defects.",
+        "dependencies": ("AC-28",),
+        "viewport": VIEWPORTS,
+    },
+)
+
+G_GROUPS = (
+    ("G01", "S1.241", "project *.json/*.js/*.txt/*.html",
+     "BOM files=0; U+FFFD=0; non-query consecutive question marks=0"),
+    ("G02", "S1.242", "data/paragraphs.json,data/hbh_events_raw.json",
+     "year backtracks=0; prose swallowed as year_header=0; years outside 1865-1955=0"),
+    ("G03", "S1.243",
+     "data/hbh_events_raw.json,data/hbh_topics.json,data/hbh_source_layer.json,data/hbh_knowledge_graph.json",
+     "event_id symmetric differences=0; duplicate keys=0; cross-file source_type mismatches=0"),
+    ("G04", "S1.244",
+     "data/hbh_locations.json,data/hbh_interactions.json,data/hbh_creations.json,data/hbh_knowledge_graph.json",
+     "bad event_id foreign keys in each of four tables=0 and 100% hit rate"),
+    ("G05", "S1.245", "data/alias_map.json,data/hbh_persons.json",
+     "multi-target alias collisions=0; duplicate standard_name=0; first_mention>last_mention=0"),
+    ("G06", "S1.246",
+     "data/hbh_persons.json,data/hbh_interactions.json,data/hbh_knowledge_graph.json",
+     "scholar source interactions=0; scholar social edges=0; event_year<birth_year-2=0"),
+    ("G07", "S1.247",
+     "data/hbh_locations.json,data/hbh_residences.json,data/hbh_events_raw.json",
+     "latitude/ longitude out of bounds=0; SCENIC_ONLY residence=0; residence overlap=0; invalid date=0"),
+    ("G08", "S1.248",
+     "data/hbh_topics.json,data/hbh_events_raw.json,audit/results/health_candidates.json",
+     "topic with other=0; unrelated illness/death=0; 民国 false 革命政治=0; 百函/石函/函谷 false 通信=0"),
+    ("G09", "S1.249",
+     "data/hbh_knowledge_graph.json,data/hbh_source_layer.json",
+     "emotional edges from non-self-written events=0; bare noisy emotion characters=0"),
+    ("G10", "S1.250", "data/hbh_knowledge_graph.json",
+     "duplicate edges=0; dangling source=0; dangling target=0; empty endpoints=0; mixed target types=0; CREATED target event=0; unsupported relations=0"),
+)
+
+B_SCENARIOS = (
+    ("B01", 12,
+     "console.error=0, pageerror=0, HTTP>=400=0, broken images=0, external requests=0 across five screens and all dialogs"),
+    ("B02", 14,
+     "five real bracket presses cycle map,atlas,river,brush,prologue with unique active item; three edit states do not switch; Alt+Tab and navigation timing pass"),
+    ("B03", 17,
+     "29 canonical cities including 12 important; 1865 hold at 2999ms and play at 3000ms; cyan route, dot, notes and leaders appear"),
+    ("B04", 17,
+     "pause click and drag to 1907/1937/1948/1955 synchronize year, residence, records and leaders; zoom/pan bounds, city history, sleep and resume pass"),
+    ("B05", 18,
+     "18 plaques with vertical leaders; trail 16.5s with six 1.6s stops; hide/show/replay, Huangshan modal pause and 0.22 dim, 212 independent artworks and all viewers pass"),
+    ("B06", 19,
+     "6 bands, 295 unique dots matching verified interactions and 12 non-overlapping cards; filter, selection, dossier counts and return pass"),
+    ("B07", 19,
+     "48 lifeline rows and three badges sorted; Zhang Shanzi spotlight dims 47 rows to 0.16; Sankey node and flow hover pass"),
+    ("B08", 20,
+     "desktop scrollHeight<=900; five brush SVGs; ink slider 1/6/12 luminance decreases and copy ranges match; compare hover and five timeline nodes pass"),
+    ("B09", 21,
+     "real dual-service health/ask, request guards, entity badges, query takeover and full intro hold, and API-stop offline degradation pass"),
+)
+
+SCREENS = ("prologue", "map", "atlas", "river", "brush")
+VISUAL_STATES = (
+    ("V01", "卷首全屏"),
+    ("V02", "舆图起卷及播放"),
+    ("V03", "舆图暂停查城"),
+    ("V04", "实景山水全景"),
+    ("V05", "实景山水弹窗及立轴"),
+    ("V06", "交游长河ThemeRiver"),
+    ("V07", "生命线甘特及桑基"),
+    ("V08", "张善孖聚光及个人深读"),
+    ("V09", "五笔七墨及积墨对比"),
+    ("V10", "书童对话窗及实体徽标"),
+)
+PRIMARY_BY_NUM = {item["num"]: item for item in PRIMARY}
+PRIMARY_BY_ID = {f"AC-{num:02d}": PRIMARY_BY_NUM[num] for num in PRIMARY_BY_NUM}
+
+
+def _entry(check_id, primary, owner, function, inputs, expected, dependencies,
+           viewport, kind):
+    return {
+        "check_id": check_id,
+        "req_id": f"REQ-{primary['num']:02d}",
+        "prd_id": f"P-{primary['num']:02d}",
+        "ac_id": f"AC-{primary['num']:02d}",
+        "owner": owner,
+        "function": function,
+        "inputs": list(dict.fromkeys(inputs)),
+        "expected": expected,
+        "dependencies": list(dependencies),
+        "viewport": list(viewport),
+        "kind": kind,
+    }
+
+
+def _primary_entry(item):
+    return _entry(
+        f"AC-{item['num']:02d}",
+        item,
+        item["owner"],
+        item["function"],
+        tuple(item["sources"]) + tuple(item["artifacts"]),
+        item["expected"],
+        item["dependencies"],
+        item["viewport"],
+        item["kind"],
+    )
+
+
+def build_entries():
+    entries = [_primary_entry(item) for item in PRIMARY]
+    integrity = PRIMARY_BY_ID["AC-25"]
+    for group, source, inputs_text, expected in G_GROUPS:
+        entries.append(_entry(
+            group,
+            integrity,
+            integrity["owner"],
+            integrity["function"],
+            tuple(integrity["sources"]) + (source,) +
+            tuple(inputs_text.split(",")),
+            expected,
+            ("AC-25",),
+            (),
+            integrity["kind"],
+        ))
+    for viewport in VIEWPORTS:
+        for scenario, ac_num, expected in B_SCENARIOS:
+            target = PRIMARY_BY_ID[f"AC-{ac_num:02d}"]
+            entries.append(_entry(
+                f"{scenario}@{viewport}",
+                target,
+                target["owner"],
+                target["function"],
+                tuple(target["sources"]) + ("web/index.html", scenario, viewport),
+                f"{scenario} at {viewport}: {expected}",
+                (f"AC-{ac_num:02d}",),
+                (viewport,),
+                target["kind"],
+            ))
+        for screen in SCREENS:
+            target = PRIMARY_BY_ID["AC-15"]
+            entries.append(_entry(
+                f"SCREEN-{screen}@{viewport}",
+                target,
+                target["owner"],
+                target["function"],
+                tuple(target["sources"]) + ("web/index.html", screen, viewport),
+                f"{screen} screen at {viewport} passes the B02-B08 layout, timing and interaction assertions.",
+                ("AC-15",),
+                (viewport,),
+                target["kind"],
+            ))
+        for visual_id, state in VISUAL_STATES:
+            target = PRIMARY_BY_ID["AC-29"]
+            entries.append(_entry(
+                f"{visual_id}@{viewport}",
+                target,
+                target["owner"],
+                "tests/browser_suite.py:W.assert_rendered",
+                tuple(target["sources"]) + (visual_id, viewport, state),
+                f"{visual_id} {state} at {viewport}: rendered, measured, archived and independently validated.",
+                ("AC-29",),
+                (viewport,),
+                target["kind"],
+            ))
+    return entries
+
+
+def build_registry(root=ROOT):
+    root = Path(root)
+    entries = build_entries()
+    registry = {
+        "schema_version": 1,
+        "project": "digital-huangbinhong",
+        "task": "1.9.7",
+        "generated_by": "scripts/build_registry.py",
+        "viewports": list(VIEWPORTS),
+        "browser_suite": BROWSER_SUITE,
+        "entries": entries,
+    }
+    target = root / REGISTRY_PATH
+    target.parent.mkdir(parents=True, exist_ok=True)
+    text = json.dumps(registry, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
+    if text.startswith("\ufeff") or "\ufffd" in text:
+        raise ValueError("registry output contains forbidden encoding damage")
+    target.write_bytes(text.encode("utf-8"))
+    return registry
+
+
+def main():
+    registry = build_registry(ROOT)
+    summary = {
+        "path": REGISTRY_PATH,
+        "requirements": len({row["req_id"] for row in registry["entries"]}),
+        "entries": len(registry["entries"]),
+        "browser_suite": registry["browser_suite"],
+        "viewports": registry["viewports"],
+    }
+    print(json.dumps(summary, ensure_ascii=False, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,2 @@
+# Keep exact bytes across Windows / macOS / Linux so C5 & index SHA-256 manifests match bit-for-bit.
+* -text

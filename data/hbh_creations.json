@@ -1,0 +1,7424 @@
+{
+  "outputs": {
+    "creations": [
+      {
+        "title": "白门清凉山",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《白门清凉山》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_67645:0:106:3:8",
+        "artwork_id": "artwork:黄宾虹:1884:黄宾虹题跋《白门清凉山》",
+        "creator_id": "黄宾虹",
+        "year": 1884,
+        "event_id": "para_67645:0:106",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_67645:0:106",
+            "para_id": "para_67645",
+            "page": 51,
+            "raw_start": 67645,
+            "raw_end": 67654,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "韬庐图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《韬庐图》",
+        "clause_span": [
+          12,
+          18
+        ],
+        "action_span": [
+          12,
+          13
+        ],
+        "title_span": [
+          14,
+          17
+        ],
+        "creation_id": "creation:para_81926:0:19:14:17",
+        "artwork_id": "artwork:黄宾虹:1897:韬庐图",
+        "creator_id": "黄宾虹",
+        "year": 1897,
+        "event_id": "para_81926:0:19",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_81926:0:19",
+            "para_id": "para_81926",
+            "page": 61,
+            "raw_start": 81938,
+            "raw_end": 81944,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "黄白山黄山诗意图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为父母官筱印作《黄白山黄山诗意图》",
+        "clause_span": [
+          3,
+          20
+        ],
+        "action_span": [
+          9,
+          10
+        ],
+        "title_span": [
+          11,
+          19
+        ],
+        "creation_id": "creation:para_86617:0:21:11:19",
+        "artwork_id": "artwork:黄宾虹:1899:黄白山黄山诗意图",
+        "creator_id": "黄宾虹",
+        "year": 1899,
+        "event_id": "para_86617:0:21",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_86617:0:21",
+            "para_id": "para_86617",
+            "page": 65,
+            "raw_start": 86620,
+            "raw_end": 86637,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "九华山图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《九华山图》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_87965:0:166:3:7",
+        "artwork_id": "artwork:黄宾虹:1900:黄宾虹题跋《九华山图》",
+        "creator_id": "黄宾虹",
+        "year": 1900,
+        "event_id": "para_87965:0:166",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_87965:0:166",
+            "para_id": "para_87965",
+            "page": 66,
+            "raw_start": 87965,
+            "raw_end": 87973,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "野径疏柯图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "写",
+        "clause": "为培芝写《野径疏柯图》",
+        "clause_span": [
+          3,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_91474:0:15:8:13",
+        "artwork_id": "artwork:黄宾虹:1901:野径疏柯图",
+        "creator_id": "黄宾虹",
+        "year": 1901,
+        "event_id": "para_91474:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_91474:0:15",
+            "para_id": "para_91474",
+            "page": 68,
+            "raw_start": 91477,
+            "raw_end": 91488,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "黄山卧游册",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《黄山卧游册》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_91611:0:63:3:8",
+        "artwork_id": "artwork:黄宾虹:1901:黄宾虹题跋《黄山卧游册》",
+        "creator_id": "黄宾虹",
+        "year": 1901,
+        "event_id": "para_91611:0:63",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_91611:0:63",
+            "para_id": "para_91611",
+            "page": 68,
+            "raw_start": 91611,
+            "raw_end": 91620,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "青山过雨浓图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "写",
+        "clause": "为啸琴写《青山过雨浓图》",
+        "clause_span": [
+          3,
+          15
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          14
+        ],
+        "creation_id": "creation:para_94705:0:16:8:14",
+        "artwork_id": "artwork:黄宾虹:1904:青山过雨浓图",
+        "creator_id": "黄宾虹",
+        "year": 1904,
+        "event_id": "para_94705:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_94705:0:16",
+            "para_id": "para_94705",
+            "page": 71,
+            "raw_start": 94708,
+            "raw_end": 94720,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "疏林淡山图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "作《疏林淡山图》",
+        "clause_span": [
+          3,
+          11
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          10
+        ],
+        "creation_id": "creation:para_127927:0:12:5:10",
+        "artwork_id": "artwork:黄宾虹:1908:疏林淡山图",
+        "creator_id": "黄宾虹",
+        "year": 1908,
+        "event_id": "para_127927:0:12",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_127927:0:12",
+            "para_id": "para_127927",
+            "page": 91,
+            "raw_start": 127930,
+            "raw_end": 127938,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "雪味厂图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为蔡哲夫作《雪味厂图》",
+        "clause_span": [
+          3,
+          14
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          13
+        ],
+        "creation_id": "creation:para_138297:0:15:9:13",
+        "artwork_id": "artwork:黄宾虹:1909:雪味厂图",
+        "creator_id": "黄宾虹",
+        "year": 1909,
+        "event_id": "para_138297:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_138297:0:15",
+            "para_id": "para_138297",
+            "page": 97,
+            "raw_start": 138300,
+            "raw_end": 138311,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "檀干村图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "画",
+        "clause": "为许承尧画《檀干村图》",
+        "clause_span": [
+          3,
+          14
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          13
+        ],
+        "creation_id": "creation:para_138345:0:15:9:13",
+        "artwork_id": "artwork:黄宾虹:1909:檀干村图",
+        "creator_id": "黄宾虹",
+        "year": 1909,
+        "event_id": "para_138345:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_138345:0:15",
+            "para_id": "para_138345",
+            "page": 97,
+            "raw_start": 138348,
+            "raw_end": 138359,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "蒹葭图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为黄节作《蒹葭图》",
+        "clause_span": [
+          2,
+          11
+        ],
+        "action_span": [
+          5,
+          6
+        ],
+        "title_span": [
+          7,
+          10
+        ],
+        "creation_id": "creation:para_139267:0:12:7:10",
+        "artwork_id": "artwork:黄宾虹:1909:蒹葭图",
+        "creator_id": "黄宾虹",
+        "year": 1909,
+        "event_id": "para_139267:0:12",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_139267:0:12",
+            "para_id": "para_139267",
+            "page": 98,
+            "raw_start": 139269,
+            "raw_end": 139278,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "荔支湾送别图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "题《荔支湾送别图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          8
+        ],
+        "creation_id": "creation:para_139515:0:241:2:8",
+        "artwork_id": "artwork:黄宾虹:1909:黄宾虹题跋《荔支湾送别图》",
+        "creator_id": "黄宾虹",
+        "year": 1909,
+        "event_id": "para_139515:0:241",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_139515:0:241",
+            "para_id": "para_139515",
+            "page": 98,
+            "raw_start": 139515,
+            "raw_end": 139524,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "惠山访听松石图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为潘飞声作《惠山访听松石图》",
+        "clause_span": [
+          2,
+          16
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          15
+        ],
+        "creation_id": "creation:para_140159:0:17:8:15",
+        "artwork_id": "artwork:黄宾虹:1909:惠山访听松石图",
+        "creator_id": "黄宾虹",
+        "year": 1909,
+        "event_id": "para_140159:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_140159:0:17",
+            "para_id": "para_140159",
+            "page": 99,
+            "raw_start": 140161,
+            "raw_end": 140175,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "西泠泛櫂图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为潘飞声作《西泠泛櫂图》",
+        "clause_span": [
+          2,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_140308:0:20:8:13",
+        "artwork_id": "artwork:黄宾虹:1909:西泠泛櫂图",
+        "creator_id": "黄宾虹",
+        "year": 1909,
+        "event_id": "para_140308:0:20",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_140308:0:20",
+            "para_id": "para_140308",
+            "page": 99,
+            "raw_start": 140310,
+            "raw_end": 140322,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "西泠泛櫂图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《西泠泛櫂图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_140329:0:160:3:8",
+        "artwork_id": "artwork:黄宾虹:1909:黄宾虹题跋《西泠泛櫂图》",
+        "creator_id": "黄宾虹",
+        "year": 1909,
+        "event_id": "para_140329:0:160",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_140329:0:160",
+            "para_id": "para_140329",
+            "page": 99,
+            "raw_start": 140329,
+            "raw_end": 140338,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "滨虹草堂图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "写",
+        "clause": "自写《滨虹草堂图》",
+        "clause_span": [
+          2,
+          11
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          10
+        ],
+        "creation_id": "creation:para_143070:0:26:5:10",
+        "artwork_id": "artwork:黄宾虹:1909:滨虹草堂图",
+        "creator_id": "黄宾虹",
+        "year": 1909,
+        "event_id": "para_143070:0:26",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_143070:0:26",
+            "para_id": "para_143070",
+            "page": 101,
+            "raw_start": 143072,
+            "raw_end": 143081,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "玄芝阁图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《玄芝阁图》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_145672:0:103:3:7",
+        "artwork_id": "artwork:黄宾虹:1909:黄宾虹题跋《玄芝阁图》",
+        "creator_id": "黄宾虹",
+        "year": 1909,
+        "event_id": "para_145672:0:103",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_145672:0:103",
+            "para_id": "para_145672",
+            "page": 102,
+            "raw_start": 145672,
+            "raw_end": 145680,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "蒹葭图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为作《蒹葭图》",
+        "clause_span": [
+          13,
+          20
+        ],
+        "action_span": [
+          14,
+          15
+        ],
+        "title_span": [
+          16,
+          19
+        ],
+        "creation_id": "creation:para_156064:0:21:16:19",
+        "artwork_id": "artwork:黄宾虹:1910:蒹葭图",
+        "creator_id": "黄宾虹",
+        "year": 1910,
+        "event_id": "para_156064:0:21",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_156064:0:21",
+            "para_id": "para_156064",
+            "page": 109,
+            "raw_start": 156077,
+            "raw_end": 156084,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "寒隐图卷",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《寒隐图卷》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_156463:0:71:3:7",
+        "artwork_id": "artwork:黄宾虹:1910:黄宾虹题跋《寒隐图卷》",
+        "creator_id": "黄宾虹",
+        "year": 1910,
+        "event_id": "para_156463:0:71",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_156463:0:71",
+            "para_id": "para_156463",
+            "page": 109,
+            "raw_start": 156463,
+            "raw_end": 156471,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "广雅书院图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《广雅书院图》赠黄节",
+        "clause_span": [
+          0,
+          11
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          7
+        ],
+        "creation_id": "creation:para_160892:0:19:2:7",
+        "artwork_id": "artwork:黄宾虹:1911:广雅书院图",
+        "creator_id": "黄宾虹",
+        "year": 1911,
+        "event_id": "para_160892:0:19",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_160892:0:19",
+            "para_id": "para_160892",
+            "page": 112,
+            "raw_start": 160892,
+            "raw_end": 160903,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "宝铁研斋图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为哈少甫（少夫）作《宝铁研斋图》",
+        "clause_span": [
+          3,
+          19
+        ],
+        "action_span": [
+          11,
+          12
+        ],
+        "title_span": [
+          13,
+          18
+        ],
+        "creation_id": "creation:para_163124:0:20:13:18",
+        "artwork_id": "artwork:黄宾虹:1911:宝铁研斋图",
+        "creator_id": "黄宾虹",
+        "year": 1911,
+        "event_id": "para_163124:0:20",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_163124:0:20",
+            "para_id": "para_163124",
+            "page": 114,
+            "raw_start": 163127,
+            "raw_end": 163143,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "泰岱图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《泰岱图》",
+        "clause_span": [
+          0,
+          7
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          6
+        ],
+        "creation_id": "creation:para_193572:0:38:3:6",
+        "artwork_id": "artwork:黄宾虹:1912:黄宾虹题跋《泰岱图》",
+        "creator_id": "黄宾虹",
+        "year": 1912,
+        "event_id": "para_193572:0:38",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_193572:0:38",
+            "para_id": "para_193572",
+            "page": 133,
+            "raw_start": 193572,
+            "raw_end": 193579,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "岱宗游迹",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为蔡哲夫作《岱宗游迹》图卷",
+        "clause_span": [
+          0,
+          13
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          10
+        ],
+        "creation_id": "creation:para_207006:0:19:6:10",
+        "artwork_id": "artwork:黄宾虹:1914:岱宗游迹",
+        "creator_id": "黄宾虹",
+        "year": 1914,
+        "event_id": "para_207006:0:19",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_207006:0:19",
+            "para_id": "para_207006",
+            "page": 142,
+            "raw_start": 207006,
+            "raw_end": 207019,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "岱宗游迹",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "跋",
+        "clause": "自跋《岱宗游迹》图卷",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          1,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_207026:0:43:3:7",
+        "artwork_id": "artwork:黄宾虹:1914:黄宾虹题跋《岱宗游迹》",
+        "creator_id": "黄宾虹",
+        "year": 1914,
+        "event_id": "para_207026:0:43",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_207026:0:43",
+            "para_id": "para_207026",
+            "page": 142,
+            "raw_start": 207026,
+            "raw_end": 207036,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "冲雪访碑图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《冲雪访碑图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_207865:0:51:3:8",
+        "artwork_id": "artwork:黄宾虹:1914:黄宾虹题跋《冲雪访碑图》",
+        "creator_id": "黄宾虹",
+        "year": 1914,
+        "event_id": "para_207865:0:51",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_207865:0:51",
+            "para_id": "para_207865",
+            "page": 143,
+            "raw_start": 207865,
+            "raw_end": 207874,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "分湖吊梦图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为叶楚伧作《分湖吊梦图》",
+        "clause_span": [
+          2,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_208157:0:15:8:13",
+        "artwork_id": "artwork:黄宾虹:1914:分湖吊梦图",
+        "creator_id": "黄宾虹",
+        "year": 1914,
+        "event_id": "para_208157:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_208157:0:15",
+            "para_id": "para_208157",
+            "page": 143,
+            "raw_start": 208159,
+            "raw_end": 208171,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "古画出洋",
+        "action": "出版",
+        "genre": "其他",
+        "trigger": "发表",
+        "clause": "黄宾虹发表了《古画出洋》一文",
+        "clause_span": [
+          858,
+          872
+        ],
+        "action_span": [
+          861,
+          863
+        ],
+        "title_span": [
+          865,
+          869
+        ],
+        "creation_id": "creation:para_224323:0:1971:865:869",
+        "artwork_id": "artwork:黄宾虹:1914:古画出洋",
+        "creator_id": "黄宾虹",
+        "year": 1914,
+        "event_id": "para_224323:0:1971",
+        "source_type": "编者按语",
+        "evidence": [
+          {
+            "event_id": "para_224323:0:1971",
+            "para_id": "para_224323",
+            "page": 153,
+            "raw_start": 225181,
+            "raw_end": 225195,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "莲藕图序",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "为内兄洪秋潭撰《莲藕图序》",
+        "clause_span": [
+          0,
+          13
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          12
+        ],
+        "creation_id": "creation:para_226801:0:14:8:12",
+        "artwork_id": "artwork:黄宾虹:1914:莲藕图序",
+        "creator_id": "黄宾虹",
+        "year": 1914,
+        "event_id": "para_226801:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_226801:0:14",
+            "para_id": "para_226801",
+            "page": 154,
+            "raw_start": 226801,
+            "raw_end": 226814,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "近游图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为胡蕴（石予）作《近游图》",
+        "clause_span": [
+          2,
+          15
+        ],
+        "action_span": [
+          9,
+          10
+        ],
+        "title_span": [
+          11,
+          14
+        ],
+        "creation_id": "creation:para_226817:0:16:11:14",
+        "artwork_id": "artwork:黄宾虹:1914:近游图",
+        "creator_id": "黄宾虹",
+        "year": 1914,
+        "event_id": "para_226817:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_226817:0:16",
+            "para_id": "para_226817",
+            "page": 154,
+            "raw_start": 226819,
+            "raw_end": 226832,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "汉印菁华",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "黄宾虹题《汉印菁华》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          9
+        ],
+        "creation_id": "creation:para_229890:0:294:5:9",
+        "artwork_id": "artwork:黄宾虹:1914:黄宾虹题跋《汉印菁华》",
+        "creator_id": "黄宾虹",
+        "year": 1914,
+        "event_id": "para_229890:0:294",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_229890:0:294",
+            "para_id": "para_229890",
+            "page": 156,
+            "raw_start": 229890,
+            "raw_end": 229900,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "祭后山图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "绘",
+        "clause": "为绘《祭后山图》和《后山诗意图册》",
+        "clause_span": [
+          10,
+          27
+        ],
+        "action_span": [
+          11,
+          12
+        ],
+        "title_span": [
+          13,
+          17
+        ],
+        "creation_id": "creation:para_230874:0:28:13:17",
+        "artwork_id": "artwork:黄宾虹:1915:祭后山图",
+        "creator_id": "黄宾虹",
+        "year": 1915,
+        "event_id": "para_230874:0:28",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_230874:0:28",
+            "para_id": "para_230874",
+            "page": 157,
+            "raw_start": 230884,
+            "raw_end": 230901,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "后山诗意图册",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "绘",
+        "clause": "为绘《祭后山图》和《后山诗意图册》",
+        "clause_span": [
+          10,
+          27
+        ],
+        "action_span": [
+          11,
+          12
+        ],
+        "title_span": [
+          20,
+          26
+        ],
+        "creation_id": "creation:para_230874:0:28:20:26",
+        "artwork_id": "artwork:黄宾虹:1915:后山诗意图册",
+        "creator_id": "黄宾虹",
+        "year": 1915,
+        "event_id": "para_230874:0:28",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_230874:0:28",
+            "para_id": "para_230874",
+            "page": 157,
+            "raw_start": 230884,
+            "raw_end": 230901,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "后山诗意图册",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "绘",
+        "clause": "黄宾虹绘《后山诗意图册》凡十六开",
+        "clause_span": [
+          293,
+          309
+        ],
+        "action_span": [
+          296,
+          297
+        ],
+        "title_span": [
+          298,
+          304
+        ],
+        "creation_id": "creation:para_231339:0:388:298:304",
+        "artwork_id": "artwork:黄宾虹:1915:后山诗意图册",
+        "creator_id": "黄宾虹",
+        "year": 1915,
+        "event_id": "para_231339:0:388",
+        "source_type": "编者按语",
+        "evidence": [
+          {
+            "event_id": "para_231339:0:388",
+            "para_id": "para_231339",
+            "page": 157,
+            "raw_start": 231632,
+            "raw_end": 231648,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "分湖归隐图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为柳亚子作《分湖归隐图》",
+        "clause_span": [
+          0,
+          12
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          11
+        ],
+        "creation_id": "creation:para_233235:0:13:6:11",
+        "artwork_id": "artwork:黄宾虹:1915:分湖归隐图",
+        "creator_id": "黄宾虹",
+        "year": 1915,
+        "event_id": "para_233235:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_233235:0:13",
+            "para_id": "para_233235",
+            "page": 158,
+            "raw_start": 233235,
+            "raw_end": 233247,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "拟唐子畏山水",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "作《拟唐子畏山水》",
+        "clause_span": [
+          3,
+          12
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          11
+        ],
+        "creation_id": "creation:para_235519:0:13:5:11",
+        "artwork_id": "artwork:黄宾虹:1915:拟唐子畏山水",
+        "creator_id": "黄宾虹",
+        "year": 1915,
+        "event_id": "para_235519:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_235519:0:13",
+            "para_id": "para_235519",
+            "page": 160,
+            "raw_start": 235431,
+            "raw_end": 235440,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "湖舫读碑图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "写",
+        "clause": "为蔡哲夫写《湖舫读碑图》卷",
+        "clause_span": [
+          3,
+          16
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          14
+        ],
+        "creation_id": "creation:para_235757:0:27:9:14",
+        "artwork_id": "artwork:黄宾虹:1915:湖舫读碑图",
+        "creator_id": "黄宾虹",
+        "year": 1915,
+        "event_id": "para_235757:0:27",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_235757:0:27",
+            "para_id": "para_235757",
+            "page": 160,
+            "raw_start": 235669,
+            "raw_end": 235682,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "马镜江画册",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "题",
+        "clause": "谱主曾为之题《马镜江画册》",
+        "clause_span": [
+          14,
+          27
+        ],
+        "action_span": [
+          19,
+          20
+        ],
+        "title_span": [
+          21,
+          26
+        ],
+        "creation_id": "creation:para_237159:0:44:21:26",
+        "artwork_id": "artwork:黄宾虹:1916:黄宾虹题跋《马镜江画册》",
+        "creator_id": "黄宾虹",
+        "year": 1916,
+        "event_id": "para_237159:0:44",
+        "source_type": "编者按语",
+        "evidence": [
+          {
+            "event_id": "para_237159:0:44",
+            "para_id": "para_237159",
+            "page": 161,
+            "raw_start": 237082,
+            "raw_end": 237095,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "泰岳图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《泰岳图》祝康有为六十岁寿",
+        "clause_span": [
+          5,
+          19
+        ],
+        "action_span": [
+          5,
+          6
+        ],
+        "title_span": [
+          7,
+          10
+        ],
+        "creation_id": "creation:para_240385:0:20:7:10",
+        "artwork_id": "artwork:黄宾虹:1917:泰岳图",
+        "creator_id": "黄宾虹",
+        "year": 1917,
+        "event_id": "para_240385:0:20",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_240385:0:20",
+            "para_id": "para_240385",
+            "page": 163,
+            "raw_start": 240299,
+            "raw_end": 240313,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "拟古图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《拟古图》赠谛部",
+        "clause_span": [
+          4,
+          13
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          9
+        ],
+        "creation_id": "creation:para_240814:0:14:6:9",
+        "artwork_id": "artwork:黄宾虹:1917:拟古图",
+        "creator_id": "黄宾虹",
+        "year": 1917,
+        "event_id": "para_240814:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_240814:0:14",
+            "para_id": "para_240814",
+            "page": 164,
+            "raw_start": 240727,
+            "raw_end": 240736,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "涧水林木图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "绘",
+        "clause": "为文翰绘《涧水林木图》",
+        "clause_span": [
+          3,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_244515:0:23:8:13",
+        "artwork_id": "artwork:黄宾虹:1917:涧水林木图",
+        "creator_id": "黄宾虹",
+        "year": 1917,
+        "event_id": "para_244515:0:23",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_244515:0:23",
+            "para_id": "para_244515",
+            "page": 166,
+            "raw_start": 244427,
+            "raw_end": 244438,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "黄宾虹",
+        "action": "篆刻",
+        "genre": "篆刻",
+        "trigger": "刻",
+        "clause": "自刻“黄宾虹“白文印",
+        "clause_span": [
+          3,
+          13
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          9
+        ],
+        "creation_id": "creation:para_245750:0:14:6:9",
+        "artwork_id": "artwork:黄宾虹:1917:黄宾虹",
+        "creator_id": "黄宾虹",
+        "year": 1917,
+        "event_id": "para_245750:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_245750:0:14",
+            "para_id": "para_245750",
+            "page": 167,
+            "raw_start": 245662,
+            "raw_end": 245672,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "校碑图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "绘",
+        "clause": "为蔡哲夫绘《校碑图》",
+        "clause_span": [
+          2,
+          12
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          11
+        ],
+        "creation_id": "creation:para_247783:0:13:8:11",
+        "artwork_id": "artwork:黄宾虹:1918:校碑图",
+        "creator_id": "黄宾虹",
+        "year": 1918,
+        "event_id": "para_247783:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_247783:0:13",
+            "para_id": "para_247783",
+            "page": 168,
+            "raw_start": 247694,
+            "raw_end": 247704,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "杨华图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "绘",
+        "clause": "为诸贞壮绘《杨华图》",
+        "clause_span": [
+          3,
+          13
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          12
+        ],
+        "creation_id": "creation:para_249498:0:19:9:12",
+        "artwork_id": "artwork:黄宾虹:1918:杨华图",
+        "creator_id": "黄宾虹",
+        "year": 1918,
+        "event_id": "para_249498:0:19",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_249498:0:19",
+            "para_id": "para_249498",
+            "page": 170,
+            "raw_start": 249410,
+            "raw_end": 249420,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "红薇感旧图并诗",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为傅熊湘作《红薇感旧图并诗》",
+        "clause_span": [
+          0,
+          14
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          13
+        ],
+        "creation_id": "creation:para_255658:0:69:6:13",
+        "artwork_id": "artwork:黄宾虹:1919:红薇感旧图并诗",
+        "creator_id": "黄宾虹",
+        "year": 1919,
+        "event_id": "para_255658:0:69",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_255658:0:69",
+            "para_id": "para_255658",
+            "page": 174,
+            "raw_start": 255567,
+            "raw_end": 255581,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "画征录商兑",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《画征录商兑》、《艺林摭谈》、《篆刻麈谈》等文数百篇",
+        "clause_span": [
+          26,
+          53
+        ],
+        "action_span": [
+          26,
+          27
+        ],
+        "title_span": [
+          28,
+          33
+        ],
+        "creation_id": "creation:para_260793:0:86:28:33",
+        "artwork_id": "artwork:黄宾虹:1919:画征录商兑",
+        "creator_id": "黄宾虹",
+        "year": 1919,
+        "event_id": "para_260793:0:86",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_260793:0:86",
+            "para_id": "para_260793",
+            "page": 177,
+            "raw_start": 260728,
+            "raw_end": 260755,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "艺林摭谈",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《画征录商兑》、《艺林摭谈》、《篆刻麈谈》等文数百篇",
+        "clause_span": [
+          26,
+          53
+        ],
+        "action_span": [
+          26,
+          27
+        ],
+        "title_span": [
+          36,
+          40
+        ],
+        "creation_id": "creation:para_260793:0:86:36:40",
+        "artwork_id": "artwork:黄宾虹:1919:艺林摭谈",
+        "creator_id": "黄宾虹",
+        "year": 1919,
+        "event_id": "para_260793:0:86",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_260793:0:86",
+            "para_id": "para_260793",
+            "page": 177,
+            "raw_start": 260728,
+            "raw_end": 260755,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "篆刻麈谈",
+        "action": "著述",
+        "genre": "篆刻",
+        "trigger": "撰",
+        "clause": "撰《画征录商兑》、《艺林摭谈》、《篆刻麈谈》等文数百篇",
+        "clause_span": [
+          26,
+          53
+        ],
+        "action_span": [
+          26,
+          27
+        ],
+        "title_span": [
+          43,
+          47
+        ],
+        "creation_id": "creation:para_260793:0:86:43:47",
+        "artwork_id": "artwork:黄宾虹:1919:篆刻麈谈",
+        "creator_id": "黄宾虹",
+        "year": 1919,
+        "event_id": "para_260793:0:86",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_260793:0:86",
+            "para_id": "para_260793",
+            "page": 177,
+            "raw_start": 260728,
+            "raw_end": 260755,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "校碑图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为罗原觉（韬庵）作《校碑图》",
+        "clause_span": [
+          4,
+          18
+        ],
+        "action_span": [
+          12,
+          13
+        ],
+        "title_span": [
+          14,
+          17
+        ],
+        "creation_id": "creation:para_275234:0:19:14:17",
+        "artwork_id": "artwork:黄宾虹:1921:校碑图",
+        "creator_id": "黄宾虹",
+        "year": 1921,
+        "event_id": "para_275234:0:19",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_275234:0:19",
+            "para_id": "para_275234",
+            "page": 187,
+            "raw_start": 275147,
+            "raw_end": 275161,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "天苏阁图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为徐珂作《天苏阁图》、《纯飞馆图》",
+        "clause_span": [
+          4,
+          21
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          13
+        ],
+        "creation_id": "creation:para_286864:0:22:9:13",
+        "artwork_id": "artwork:黄宾虹:1922:天苏阁图",
+        "creator_id": "黄宾虹",
+        "year": 1922,
+        "event_id": "para_286864:0:22",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_286864:0:22",
+            "para_id": "para_286864",
+            "page": 195,
+            "raw_start": 286777,
+            "raw_end": 286794,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "纯飞馆图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为徐珂作《天苏阁图》、《纯飞馆图》",
+        "clause_span": [
+          4,
+          21
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          16,
+          20
+        ],
+        "creation_id": "creation:para_286864:0:22:16:20",
+        "artwork_id": "artwork:黄宾虹:1922:纯飞馆图",
+        "creator_id": "黄宾虹",
+        "year": 1922,
+        "event_id": "para_286864:0:22",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_286864:0:22",
+            "para_id": "para_286864",
+            "page": 195,
+            "raw_start": 286777,
+            "raw_end": 286794,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "仿元人山水",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《仿元人山水》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_291815:0:57:3:8",
+        "artwork_id": "artwork:黄宾虹:1923:黄宾虹题跋《仿元人山水》",
+        "creator_id": "黄宾虹",
+        "year": 1923,
+        "event_id": "para_291815:0:57",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_291815:0:57",
+            "para_id": "para_291815",
+            "page": 198,
+            "raw_start": 291724,
+            "raw_end": 291733,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "海虞山图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "作《海虞山图》",
+        "clause_span": [
+          0,
+          7
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          6
+        ],
+        "creation_id": "creation:para_297070:0:14:2:6",
+        "artwork_id": "artwork:黄宾虹:1923:海虞山图",
+        "creator_id": "黄宾虹",
+        "year": 1923,
+        "event_id": "para_297070:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_297070:0:14",
+            "para_id": "para_297070",
+            "page": 202,
+            "raw_start": 296979,
+            "raw_end": 296986,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "嘉陵山水图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为易孺作《嘉陵山水图》",
+        "clause_span": [
+          3,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_306348:0:37:8:13",
+        "artwork_id": "artwork:黄宾虹:1925:嘉陵山水图",
+        "creator_id": "黄宾虹",
+        "year": 1925,
+        "event_id": "para_306348:0:37",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_306348:0:37",
+            "para_id": "para_306348",
+            "page": 209,
+            "raw_start": 306260,
+            "raw_end": 306271,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "登高望远图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为郑旼（遗苏）族裔程完心作《登高望远图》",
+        "clause_span": [
+          3,
+          23
+        ],
+        "action_span": [
+          15,
+          16
+        ],
+        "title_span": [
+          17,
+          22
+        ],
+        "creation_id": "creation:para_307734:0:24:17:22",
+        "artwork_id": "artwork:黄宾虹:1925:登高望远图",
+        "creator_id": "黄宾虹",
+        "year": 1925,
+        "event_id": "para_307734:0:24",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_307734:0:24",
+            "para_id": "para_307734",
+            "page": 210,
+            "raw_start": 307646,
+            "raw_end": 307666,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "访碑图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为收藏家刘晦之作《访碑图》",
+        "clause_span": [
+          4,
+          17
+        ],
+        "action_span": [
+          11,
+          12
+        ],
+        "title_span": [
+          13,
+          16
+        ],
+        "creation_id": "creation:para_307917:0:18:13:16",
+        "artwork_id": "artwork:黄宾虹:1925:访碑图",
+        "creator_id": "黄宾虹",
+        "year": 1925,
+        "event_id": "para_307917:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_307917:0:18",
+            "para_id": "para_307917",
+            "page": 210,
+            "raw_start": 307830,
+            "raw_end": 307843,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "黄山文殊台图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为王雪帆作《黄山文殊台图》",
+        "clause_span": [
+          3,
+          16
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          15
+        ],
+        "creation_id": "creation:para_314587:0:17:9:15",
+        "artwork_id": "artwork:黄宾虹:1925:黄山文殊台图",
+        "creator_id": "黄宾虹",
+        "year": 1925,
+        "event_id": "para_314587:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_314587:0:17",
+            "para_id": "para_314587",
+            "page": 214,
+            "raw_start": 314499,
+            "raw_end": 314512,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "雨后游齐山",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "作《雨后游齐山》等刊于《艺观》画刊",
+        "clause_span": [
+          0,
+          17
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          7
+        ],
+        "creation_id": "creation:para_317835:0:18:2:7",
+        "artwork_id": "artwork:黄宾虹:1926:雨后游齐山",
+        "creator_id": "黄宾虹",
+        "year": 1926,
+        "event_id": "para_317835:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_317835:0:18",
+            "para_id": "para_317835",
+            "page": 216,
+            "raw_start": 317744,
+            "raw_end": 317761,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "雨后游齐山",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《雨后游齐山》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_317854:0:53:3:8",
+        "artwork_id": "artwork:黄宾虹:1926:黄宾虹题跋《雨后游齐山》",
+        "creator_id": "黄宾虹",
+        "year": 1926,
+        "event_id": "para_317854:0:53",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_317854:0:53",
+            "para_id": "para_317854",
+            "page": 216,
+            "raw_start": 317763,
+            "raw_end": 317772,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "红树室图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为陆丹林作《红树室图》",
+        "clause_span": [
+          3,
+          14
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          13
+        ],
+        "creation_id": "creation:para_318970:0:15:9:13",
+        "artwork_id": "artwork:黄宾虹:1926:红树室图",
+        "creator_id": "黄宾虹",
+        "year": 1926,
+        "event_id": "para_318970:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_318970:0:15",
+            "para_id": "para_318970",
+            "page": 217,
+            "raw_start": 318882,
+            "raw_end": 318893,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "浙游纪胜图册",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为谈月色作《浙游纪胜图册》",
+        "clause_span": [
+          4,
+          17
+        ],
+        "action_span": [
+          8,
+          9
+        ],
+        "title_span": [
+          10,
+          16
+        ],
+        "creation_id": "creation:para_319043:0:18:10:16",
+        "artwork_id": "artwork:黄宾虹:1926:浙游纪胜图册",
+        "creator_id": "黄宾虹",
+        "year": 1926,
+        "event_id": "para_319043:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_319043:0:18",
+            "para_id": "para_319043",
+            "page": 217,
+            "raw_start": 318956,
+            "raw_end": 318969,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "拟李晞古江寺图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为黄般若作《拟李晞古江寺图》",
+        "clause_span": [
+          9,
+          23
+        ],
+        "action_span": [
+          13,
+          14
+        ],
+        "title_span": [
+          15,
+          22
+        ],
+        "creation_id": "creation:para_322963:0:24:15:22",
+        "artwork_id": "artwork:黄宾虹:1926:拟李晞古江寺图",
+        "creator_id": "黄宾虹",
+        "year": 1926,
+        "event_id": "para_322963:0:24",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_322963:0:24",
+            "para_id": "para_322963",
+            "page": 220,
+            "raw_start": 322881,
+            "raw_end": 322895,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "篝镫纺读图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为陆丹林作《篝镫纺读图》",
+        "clause_span": [
+          2,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_326183:0:15:8:13",
+        "artwork_id": "artwork:黄宾虹:1927:篝镫纺读图",
+        "creator_id": "黄宾虹",
+        "year": 1927,
+        "event_id": "para_326183:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_326183:0:15",
+            "para_id": "para_326183",
+            "page": 222,
+            "raw_start": 326094,
+            "raw_end": 326106,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "勘书图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《勘书图》",
+        "clause_span": [
+          0,
+          7
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          6
+        ],
+        "creation_id": "creation:para_327125:0:53:3:6",
+        "artwork_id": "artwork:黄宾虹:1927:黄宾虹题跋《勘书图》",
+        "creator_id": "黄宾虹",
+        "year": 1927,
+        "event_id": "para_327125:0:53",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_327125:0:53",
+            "para_id": "para_327125",
+            "page": 223,
+            "raw_start": 327034,
+            "raw_end": 327041,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "练滨草堂图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《练滨草堂图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_327855:0:170:3:8",
+        "artwork_id": "artwork:黄宾虹:1927:黄宾虹题跋《练滨草堂图》",
+        "creator_id": "黄宾虹",
+        "year": 1927,
+        "event_id": "para_327855:0:170",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_327855:0:170",
+            "para_id": "para_327855",
+            "page": 224,
+            "raw_start": 327764,
+            "raw_end": 327773,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "练滨草堂图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "写",
+        "clause": "余因写《练滨草堂图》",
+        "clause_span": [
+          142,
+          152
+        ],
+        "action_span": [
+          144,
+          145
+        ],
+        "title_span": [
+          146,
+          151
+        ],
+        "creation_id": "creation:para_327855:0:170:146:151",
+        "artwork_id": "artwork:黄宾虹:1927:练滨草堂图",
+        "creator_id": "黄宾虹",
+        "year": 1927,
+        "event_id": "para_327855:0:170",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_327855:0:170",
+            "para_id": "para_327855",
+            "page": 224,
+            "raw_start": 327906,
+            "raw_end": 327916,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "池州青玉峡",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "画",
+        "clause": "画《池州青玉峡》图",
+        "clause_span": [
+          4,
+          13
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          11
+        ],
+        "creation_id": "creation:para_329267:0:31:6:11",
+        "artwork_id": "artwork:黄宾虹:1927:池州青玉峡",
+        "creator_id": "黄宾虹",
+        "year": 1927,
+        "event_id": "para_329267:0:31",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_329267:0:31",
+            "para_id": "para_329267",
+            "page": 225,
+            "raw_start": 329180,
+            "raw_end": 329189,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "池阳待闸",
+        "action": "书法",
+        "genre": "书法",
+        "trigger": "书",
+        "clause": "书《池阳待闸》诗合璧扇页寄赠陈直",
+        "clause_span": [
+          14,
+          30
+        ],
+        "action_span": [
+          14,
+          15
+        ],
+        "title_span": [
+          16,
+          20
+        ],
+        "creation_id": "creation:para_329267:0:31:16:20",
+        "artwork_id": "artwork:黄宾虹:1927:池阳待闸",
+        "creator_id": "黄宾虹",
+        "year": 1927,
+        "event_id": "para_329267:0:31",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_329267:0:31",
+            "para_id": "para_329267",
+            "page": 225,
+            "raw_start": 329190,
+            "raw_end": 329206,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "采石矶图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为张𬤊斋作《采石矶图》",
+        "clause_span": [
+          5,
+          16
+        ],
+        "action_span": [
+          9,
+          10
+        ],
+        "title_span": [
+          11,
+          15
+        ],
+        "creation_id": "creation:para_333475:0:17:11:15",
+        "artwork_id": "artwork:黄宾虹:1928:采石矶图",
+        "creator_id": "黄宾虹",
+        "year": 1928,
+        "event_id": "para_333475:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_333475:0:17",
+            "para_id": "para_333475",
+            "page": 228,
+            "raw_start": 333389,
+            "raw_end": 333400,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "漓江山色图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "绘",
+        "clause": "为陶冷月绘《漓江山色图》",
+        "clause_span": [
+          0,
+          12
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          11
+        ],
+        "creation_id": "creation:para_354469:0:13:6:11",
+        "artwork_id": "artwork:黄宾虹:1928:漓江山色图",
+        "creator_id": "黄宾虹",
+        "year": 1928,
+        "event_id": "para_354469:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_354469:0:13",
+            "para_id": "para_354469",
+            "page": 242,
+            "raw_start": 354378,
+            "raw_end": 354390,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "挹珊先生机丝夜月图题咏集",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "题《挹珊先生机丝夜月图题咏集》",
+        "clause_span": [
+          4,
+          19
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          18
+        ],
+        "creation_id": "creation:para_355946:0:20:6:18",
+        "artwork_id": "artwork:黄宾虹:1928:黄宾虹题跋《挹珊先生机丝夜月图题咏集》",
+        "creator_id": "黄宾虹",
+        "year": 1928,
+        "event_id": "para_355946:0:20",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_355946:0:20",
+            "para_id": "para_355946",
+            "page": 243,
+            "raw_start": 355859,
+            "raw_end": 355874,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "挹珊先生机丝夜月图题咏集",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "题《挹珊先生机丝夜月图题咏集》",
+        "clause_span": [
+          0,
+          15
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          14
+        ],
+        "creation_id": "creation:para_355967:0:87:2:14",
+        "artwork_id": "artwork:黄宾虹:1928:黄宾虹题跋《挹珊先生机丝夜月图题咏集》",
+        "creator_id": "黄宾虹",
+        "year": 1928,
+        "event_id": "para_355967:0:87",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_355967:0:87",
+            "para_id": "para_355967",
+            "page": 243,
+            "raw_start": 355876,
+            "raw_end": 355891,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "六法感言",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "并撰《六法感言》刊于第二期",
+        "clause_span": [
+          22,
+          35
+        ],
+        "action_span": [
+          23,
+          24
+        ],
+        "title_span": [
+          25,
+          29
+        ],
+        "creation_id": "creation:para_378547:0:36:25:29",
+        "artwork_id": "artwork:黄宾虹:1929:六法感言",
+        "creator_id": "黄宾虹",
+        "year": 1929,
+        "event_id": "para_378547:0:36",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_378547:0:36",
+            "para_id": "para_378547",
+            "page": 257,
+            "raw_start": 378478,
+            "raw_end": 378491,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "桂林叠彩山图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《桂林叠彩山图》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          9
+        ],
+        "creation_id": "creation:para_385921:0:61:3:9",
+        "artwork_id": "artwork:黄宾虹:1929:黄宾虹题跋《桂林叠彩山图》",
+        "creator_id": "黄宾虹",
+        "year": 1929,
+        "event_id": "para_385921:0:61",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_385921:0:61",
+            "para_id": "para_385921",
+            "page": 262,
+            "raw_start": 385830,
+            "raw_end": 385840,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "山水",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《山水》",
+        "clause_span": [
+          0,
+          6
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          5
+        ],
+        "creation_id": "creation:para_386021:0:68:3:5",
+        "artwork_id": "artwork:黄宾虹:1929:黄宾虹题跋《山水》",
+        "creator_id": "黄宾虹",
+        "year": 1929,
+        "event_id": "para_386021:0:68",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_386021:0:68",
+            "para_id": "para_386021",
+            "page": 262,
+            "raw_start": 385930,
+            "raw_end": 385936,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "漓江纪游",
+        "action": "书法",
+        "genre": "书法",
+        "trigger": "书",
+        "clause": "为王春渠书《漓江纪游》",
+        "clause_span": [
+          4,
+          15
+        ],
+        "action_span": [
+          8,
+          9
+        ],
+        "title_span": [
+          10,
+          14
+        ],
+        "creation_id": "creation:para_386206:0:16:10:14",
+        "artwork_id": "artwork:黄宾虹:1929:漓江纪游",
+        "creator_id": "黄宾虹",
+        "year": 1929,
+        "event_id": "para_386206:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_386206:0:16",
+            "para_id": "para_386206",
+            "page": 262,
+            "raw_start": 386119,
+            "raw_end": 386130,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "粉红城主双钩各种碑帖",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "题《粉红城主双钩各种碑帖》",
+        "clause_span": [
+          0,
+          13
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          12
+        ],
+        "creation_id": "creation:para_399933:0:69:2:12",
+        "artwork_id": "artwork:黄宾虹:1929:黄宾虹题跋《粉红城主双钩各种碑帖》",
+        "creator_id": "黄宾虹",
+        "year": 1929,
+        "event_id": "para_399933:0:69",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_399933:0:69",
+            "para_id": "para_399933",
+            "page": 271,
+            "raw_start": 399842,
+            "raw_end": 399855,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "丰溪旧筑",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《丰溪旧筑》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_416557:0:41:3:7",
+        "artwork_id": "artwork:黄宾虹:1929:黄宾虹题跋《丰溪旧筑》",
+        "creator_id": "黄宾虹",
+        "year": 1929,
+        "event_id": "para_416557:0:41",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_416557:0:41",
+            "para_id": "para_416557",
+            "page": 282,
+            "raw_start": 416466,
+            "raw_end": 416474,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "澹远楼图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "应请为商务印书馆同仁费范九作《澹远楼图》",
+        "clause_span": [
+          3,
+          23
+        ],
+        "action_span": [
+          16,
+          17
+        ],
+        "title_span": [
+          18,
+          22
+        ],
+        "creation_id": "creation:para_433660:0:24:18:22",
+        "artwork_id": "artwork:黄宾虹:1930:澹远楼图",
+        "creator_id": "黄宾虹",
+        "year": 1930,
+        "event_id": "para_433660:0:24",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_433660:0:24",
+            "para_id": "para_433660",
+            "page": 293,
+            "raw_start": 433572,
+            "raw_end": 433592,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "澹远楼图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《澹远楼图》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_433788:0:47:3:7",
+        "artwork_id": "artwork:黄宾虹:1930:黄宾虹题跋《澹远楼图》",
+        "creator_id": "黄宾虹",
+        "year": 1930,
+        "event_id": "para_433788:0:47",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_433788:0:47",
+            "para_id": "para_433788",
+            "page": 293,
+            "raw_start": 433697,
+            "raw_end": 433705,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "风轩水槛图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为陈泽霈作《风轩水槛图》",
+        "clause_span": [
+          3,
+          15
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          14
+        ],
+        "creation_id": "creation:para_434260:0:16:9:14",
+        "artwork_id": "artwork:黄宾虹:1930:风轩水槛图",
+        "creator_id": "黄宾虹",
+        "year": 1930,
+        "event_id": "para_434260:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_434260:0:16",
+            "para_id": "para_434260",
+            "page": 294,
+            "raw_start": 434172,
+            "raw_end": 434184,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "金华山图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《金华山图》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_439623:0:193:3:7",
+        "artwork_id": "artwork:黄宾虹:1930:黄宾虹题跋《金华山图》",
+        "creator_id": "黄宾虹",
+        "year": 1930,
+        "event_id": "para_439623:0:193",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_439623:0:193",
+            "para_id": "para_439623",
+            "page": 297,
+            "raw_start": 439532,
+            "raw_end": 439540,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "枫桥夜冷图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为陆丹林作《枫桥夜冷图》",
+        "clause_span": [
+          3,
+          15
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          14
+        ],
+        "creation_id": "creation:para_440193:0:16:9:14",
+        "artwork_id": "artwork:黄宾虹:1930:枫桥夜冷图",
+        "creator_id": "黄宾虹",
+        "year": 1930,
+        "event_id": "para_440193:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_440193:0:16",
+            "para_id": "para_440193",
+            "page": 298,
+            "raw_start": 439904,
+            "raw_end": 439916,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "石雨草堂图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为许承尧作《石雨草堂图》",
+        "clause_span": [
+          2,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_443815:0:25:8:13",
+        "artwork_id": "artwork:黄宾虹:1930:石雨草堂图",
+        "creator_id": "黄宾虹",
+        "year": 1930,
+        "event_id": "para_443815:0:25",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_443815:0:25",
+            "para_id": "para_443815",
+            "page": 300,
+            "raw_start": 443525,
+            "raw_end": 443537,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "桂林山水图卷",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《桂林山水图卷》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          9
+        ],
+        "creation_id": "creation:para_445875:0:390:3:9",
+        "artwork_id": "artwork:黄宾虹:1931:黄宾虹题跋《桂林山水图卷》",
+        "creator_id": "黄宾虹",
+        "year": 1931,
+        "event_id": "para_445875:0:390",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_445875:0:390",
+            "para_id": "para_445875",
+            "page": 302,
+            "raw_start": 445583,
+            "raw_end": 445593,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "绿绮园图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《绿绮园图》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_446266:0:52:3:7",
+        "artwork_id": "artwork:黄宾虹:1931:黄宾虹题跋《绿绮园图》",
+        "creator_id": "黄宾虹",
+        "year": 1931,
+        "event_id": "para_446266:0:52",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_446266:0:52",
+            "para_id": "para_446266",
+            "page": 302,
+            "raw_start": 445974,
+            "raw_end": 445982,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "雁荡风景",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《雁荡风景》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_453385:0:41:3:7",
+        "artwork_id": "artwork:黄宾虹:1931:黄宾虹题跋《雁荡风景》",
+        "creator_id": "黄宾虹",
+        "year": 1931,
+        "event_id": "para_453385:0:41",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_453385:0:41",
+            "para_id": "para_453385",
+            "page": 306,
+            "raw_start": 453093,
+            "raw_end": 453101,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "雁山梯云谷图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为余静芝作《雁山梯云谷图》",
+        "clause_span": [
+          0,
+          13
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          12
+        ],
+        "creation_id": "creation:para_453613:0:14:6:12",
+        "artwork_id": "artwork:黄宾虹:1931:雁山梯云谷图",
+        "creator_id": "黄宾虹",
+        "year": 1931,
+        "event_id": "para_453613:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_453613:0:14",
+            "para_id": "para_453613",
+            "page": 307,
+            "raw_start": 453321,
+            "raw_end": 453334,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "王石谷画〈南巡图〉粉本",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "题《王石谷画〈南巡图〉粉本》",
+        "clause_span": [
+          0,
+          14
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          13
+        ],
+        "creation_id": "creation:para_470509:0:114:2:13",
+        "artwork_id": "artwork:黄宾虹:1932:黄宾虹题跋《王石谷画〈南巡图〉粉本》",
+        "creator_id": "黄宾虹",
+        "year": 1932,
+        "event_id": "para_470509:0:114",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_470509:0:114",
+            "para_id": "para_470509",
+            "page": 318,
+            "raw_start": 470217,
+            "raw_end": 470231,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "湖荷忆昨图",
+        "action": "作画",
+        "genre": "花鸟",
+        "trigger": "作",
+        "clause": "为黄节作《湖荷忆昨图》",
+        "clause_span": [
+          3,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_470663:0:31:8:13",
+        "artwork_id": "artwork:黄宾虹:1932:湖荷忆昨图",
+        "creator_id": "黄宾虹",
+        "year": 1932,
+        "event_id": "para_470663:0:31",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_470663:0:31",
+            "para_id": "para_470663",
+            "page": 318,
+            "raw_start": 470374,
+            "raw_end": 470385,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "湖荷忆昨图",
+        "action": "题跋",
+        "genre": "花鸟",
+        "trigger": "自题",
+        "clause": "自题《湖荷忆昨图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_470695:0:35:3:8",
+        "artwork_id": "artwork:黄宾虹:1932:黄宾虹题跋《湖荷忆昨图》",
+        "creator_id": "黄宾虹",
+        "year": 1932,
+        "event_id": "para_470695:0:35",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_470695:0:35",
+            "para_id": "para_470695",
+            "page": 318,
+            "raw_start": 470403,
+            "raw_end": 470412,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "听帆图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为唐天如作《听帆图》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          9
+        ],
+        "creation_id": "creation:para_470791:0:11:6:9",
+        "artwork_id": "artwork:黄宾虹:1932:听帆图",
+        "creator_id": "黄宾虹",
+        "year": 1932,
+        "event_id": "para_470791:0:11",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_470791:0:11",
+            "para_id": "para_470791",
+            "page": 318,
+            "raw_start": 470499,
+            "raw_end": 470509,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "听帆图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《听帆图》",
+        "clause_span": [
+          0,
+          7
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          6
+        ],
+        "creation_id": "creation:para_470803:0:31:3:6",
+        "artwork_id": "artwork:黄宾虹:1932:黄宾虹题跋《听帆图》",
+        "creator_id": "黄宾虹",
+        "year": 1932,
+        "event_id": "para_470803:0:31",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_470803:0:31",
+            "para_id": "para_470803",
+            "page": 318,
+            "raw_start": 470511,
+            "raw_end": 470518,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "弁言",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《弁言》、《画学常识》刊其上",
+        "clause_span": [
+          18,
+          33
+        ],
+        "action_span": [
+          18,
+          19
+        ],
+        "title_span": [
+          20,
+          22
+        ],
+        "creation_id": "creation:para_478539:0:34:20:22",
+        "artwork_id": "artwork:黄宾虹:1932:弁言",
+        "creator_id": "黄宾虹",
+        "year": 1932,
+        "event_id": "para_478539:0:34",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_478539:0:34",
+            "para_id": "para_478539",
+            "page": 324,
+            "raw_start": 478265,
+            "raw_end": 478280,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "画学常识",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《弁言》、《画学常识》刊其上",
+        "clause_span": [
+          18,
+          33
+        ],
+        "action_span": [
+          18,
+          19
+        ],
+        "title_span": [
+          25,
+          29
+        ],
+        "creation_id": "creation:para_478539:0:34:25:29",
+        "artwork_id": "artwork:黄宾虹:1932:画学常识",
+        "creator_id": "黄宾虹",
+        "year": 1932,
+        "event_id": "para_478539:0:34",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_478539:0:34",
+            "para_id": "para_478539",
+            "page": 324,
+            "raw_start": 478265,
+            "raw_end": 478280,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "岁朝图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《岁朝图》",
+        "clause_span": [
+          0,
+          7
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          6
+        ],
+        "creation_id": "creation:para_496398:0:26:3:6",
+        "artwork_id": "artwork:黄宾虹:1933:黄宾虹题跋《岁朝图》",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_496398:0:26",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_496398:0:26",
+            "para_id": "para_496398",
+            "page": 336,
+            "raw_start": 496106,
+            "raw_end": 496113,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "岁朝图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《岁朝图》",
+        "clause_span": [
+          0,
+          7
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          6
+        ],
+        "creation_id": "creation:para_496486:0:38:3:6",
+        "artwork_id": "artwork:黄宾虹:1933:黄宾虹题跋《岁朝图》",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_496486:0:38",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_496486:0:38",
+            "para_id": "para_496486",
+            "page": 336,
+            "raw_start": 496194,
+            "raw_end": 496201,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "中国名画变迁说",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《中国名画变迁说》",
+        "clause_span": [
+          2,
+          12
+        ],
+        "action_span": [
+          2,
+          3
+        ],
+        "title_span": [
+          4,
+          11
+        ],
+        "creation_id": "creation:para_507359:0:40:4:11",
+        "artwork_id": "artwork:黄宾虹:1933:中国名画变迁说",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_507359:0:40",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_507359:0:40",
+            "para_id": "para_507359",
+            "page": 343,
+            "raw_start": 507069,
+            "raw_end": 507079,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "青城山图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "在常道观为道长彭椿仙作《青城山图》",
+        "clause_span": [
+          0,
+          17
+        ],
+        "action_span": [
+          10,
+          11
+        ],
+        "title_span": [
+          12,
+          16
+        ],
+        "creation_id": "creation:para_509762:0:18:12:16",
+        "artwork_id": "artwork:黄宾虹:1933:青城山图",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_509762:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_509762:0:18",
+            "para_id": "para_509762",
+            "page": 345,
+            "raw_start": 509470,
+            "raw_end": 509487,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "荔浦纪游",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《荔浦纪游》山水画赠价屏",
+        "clause_span": [
+          0,
+          13
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          6
+        ],
+        "creation_id": "creation:para_511595:0:14:2:6",
+        "artwork_id": "artwork:黄宾虹:1933:荔浦纪游",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_511595:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_511595:0:14",
+            "para_id": "para_511595",
+            "page": 346,
+            "raw_start": 511303,
+            "raw_end": 511316,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "蜀游山水册",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为姚石子作《蜀游山水册》",
+        "clause_span": [
+          3,
+          15
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          14
+        ],
+        "creation_id": "creation:para_520328:0:16:9:14",
+        "artwork_id": "artwork:黄宾虹:1933:蜀游山水册",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_520328:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_520328:0:16",
+            "para_id": "para_520328",
+            "page": 353,
+            "raw_start": 520039,
+            "raw_end": 520051,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "嘉陵江山水图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为冯文凤作《嘉陵江山水图》",
+        "clause_span": [
+          0,
+          13
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          12
+        ],
+        "creation_id": "creation:para_525166:0:14:6:12",
+        "artwork_id": "artwork:黄宾虹:1933:嘉陵江山水图",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_525166:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_525166:0:14",
+            "para_id": "para_525166",
+            "page": 356,
+            "raw_start": 524874,
+            "raw_end": 524887,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "嘉陵江山水图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《嘉陵江山水图》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          9
+        ],
+        "creation_id": "creation:para_525181:0:51:3:9",
+        "artwork_id": "artwork:黄宾虹:1933:黄宾虹题跋《嘉陵江山水图》",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_525181:0:51",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_525181:0:51",
+            "para_id": "para_525181",
+            "page": 356,
+            "raw_start": 524889,
+            "raw_end": 524899,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "蜀中纪游图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为高燮作《蜀中纪游图》",
+        "clause_span": [
+          0,
+          11
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          10
+        ],
+        "creation_id": "creation:para_526939:0:12:5:10",
+        "artwork_id": "artwork:黄宾虹:1933:蜀中纪游图",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_526939:0:12",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_526939:0:12",
+            "para_id": "para_526939",
+            "page": 357,
+            "raw_start": 526647,
+            "raw_end": 526658,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "蜀中纪游图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《蜀中纪游图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_526952:0:63:3:8",
+        "artwork_id": "artwork:黄宾虹:1933:黄宾虹题跋《蜀中纪游图》",
+        "creator_id": "黄宾虹",
+        "year": 1933,
+        "event_id": "para_526952:0:63",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_526952:0:63",
+            "para_id": "para_526952",
+            "page": 357,
+            "raw_start": 526660,
+            "raw_end": 526669,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "蜀西老人邨图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《蜀西老人邨图》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          9
+        ],
+        "creation_id": "creation:para_531017:0:60:3:9",
+        "artwork_id": "artwork:黄宾虹:1934:黄宾虹题跋《蜀西老人邨图》",
+        "creator_id": "黄宾虹",
+        "year": 1934,
+        "event_id": "para_531017:0:60",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_531017:0:60",
+            "para_id": "para_531017",
+            "page": 360,
+            "raw_start": 530725,
+            "raw_end": 530735,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "论中国艺术之将来",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《论中国艺术之将来》刊于《美术杂志》创刊号",
+        "clause_span": [
+          6,
+          28
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          16
+        ],
+        "creation_id": "creation:para_532938:0:42:8:16",
+        "artwork_id": "artwork:黄宾虹:1934:论中国艺术之将来",
+        "creator_id": "黄宾虹",
+        "year": 1934,
+        "event_id": "para_532938:0:42",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_532938:0:42",
+            "para_id": "para_532938",
+            "page": 361,
+            "raw_start": 532652,
+            "raw_end": 532674,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "梅石图",
+        "action": "作画",
+        "genre": "花鸟",
+        "trigger": "作",
+        "clause": "与何香凝合作《梅石图》",
+        "clause_span": [
+          2,
+          13
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          12
+        ],
+        "creation_id": "creation:para_543316:0:14:9:12",
+        "artwork_id": "artwork:黄宾虹:1934:梅石图",
+        "creator_id": "黄宾虹",
+        "year": 1934,
+        "event_id": "para_543316:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_543316:0:14",
+            "para_id": "para_543316",
+            "page": 368,
+            "raw_start": 543026,
+            "raw_end": 543037,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "江行杂咏诗意图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "作《江行杂咏诗意图》赠岳东美",
+        "clause_span": [
+          3,
+          17
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          12
+        ],
+        "creation_id": "creation:para_543751:0:18:5:12",
+        "artwork_id": "artwork:黄宾虹:1934:江行杂咏诗意图",
+        "creator_id": "黄宾虹",
+        "year": 1934,
+        "event_id": "para_543751:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_543751:0:18",
+            "para_id": "para_543751",
+            "page": 368,
+            "raw_start": 543462,
+            "raw_end": 543476,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "听帆楼图卷",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为唐天如再作《听帆楼图卷》",
+        "clause_span": [
+          2,
+          15
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          14
+        ],
+        "creation_id": "creation:para_551460:0:16:9:14",
+        "artwork_id": "artwork:黄宾虹:1934:听帆楼图卷",
+        "creator_id": "黄宾虹",
+        "year": 1934,
+        "event_id": "para_551460:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_551460:0:16",
+            "para_id": "para_551460",
+            "page": 373,
+            "raw_start": 551170,
+            "raw_end": 551183,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "深山梵音图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《深山梵音图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_602903:0:45:3:8",
+        "artwork_id": "artwork:黄宾虹:1935:黄宾虹题跋《深山梵音图》",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_602903:0:45",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_602903:0:45",
+            "para_id": "para_602903",
+            "page": 407,
+            "raw_start": 602611,
+            "raw_end": 602620,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "桂林八景图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为陈柱作《桂林八景图》",
+        "clause_span": [
+          3,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_604598:0:15:8:13",
+        "artwork_id": "artwork:黄宾虹:1935:桂林八景图",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_604598:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_604598:0:15",
+            "para_id": "para_604598",
+            "page": 408,
+            "raw_start": 604309,
+            "raw_end": 604320,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "桂林八景图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "“黄先生又为余作《桂林八景图》",
+        "clause_span": [
+          8,
+          23
+        ],
+        "action_span": [
+          15,
+          16
+        ],
+        "title_span": [
+          17,
+          22
+        ],
+        "creation_id": "creation:para_604614:0:180:17:22",
+        "artwork_id": "artwork:黄宾虹:1935:桂林八景图",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_604614:0:180",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_604614:0:180",
+            "para_id": "para_604614",
+            "page": 408,
+            "raw_start": 604330,
+            "raw_end": 604345,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "漓江揽胜亭图卷",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为林次瓞作《漓江揽胜亭图卷》",
+        "clause_span": [
+          3,
+          17
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          16
+        ],
+        "creation_id": "creation:para_612843:0:18:9:16",
+        "artwork_id": "artwork:黄宾虹:1935:漓江揽胜亭图卷",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_612843:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_612843:0:18",
+            "para_id": "para_612843",
+            "page": 413,
+            "raw_start": 612554,
+            "raw_end": 612568,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "九龙潭图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《九龙潭图》",
+        "clause_span": [
+          9,
+          16
+        ],
+        "action_span": [
+          9,
+          10
+        ],
+        "title_span": [
+          11,
+          15
+        ],
+        "creation_id": "creation:para_618347:0:17:11:15",
+        "artwork_id": "artwork:黄宾虹:1935:九龙潭图",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_618347:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_618347:0:17",
+            "para_id": "para_618347",
+            "page": 417,
+            "raw_start": 618064,
+            "raw_end": 618071,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "云归图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "画",
+        "clause": "为孙仲英画《云归图》",
+        "clause_span": [
+          4,
+          14
+        ],
+        "action_span": [
+          8,
+          9
+        ],
+        "title_span": [
+          10,
+          13
+        ],
+        "creation_id": "creation:para_618414:0:15:10:13",
+        "artwork_id": "artwork:黄宾虹:1935:云归图",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_618414:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_618414:0:15",
+            "para_id": "para_618414",
+            "page": 417,
+            "raw_start": 618126,
+            "raw_end": 618136,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "九龙山水图卷",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "写",
+        "clause": "为唐天如用焦墨法写《九龙山水图卷》",
+        "clause_span": [
+          0,
+          17
+        ],
+        "action_span": [
+          8,
+          9
+        ],
+        "title_span": [
+          10,
+          16
+        ],
+        "creation_id": "creation:para_618559:0:18:10:16",
+        "artwork_id": "artwork:黄宾虹:1935:九龙山水图卷",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_618559:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_618559:0:18",
+            "para_id": "para_618559",
+            "page": 417,
+            "raw_start": 618267,
+            "raw_end": 618284,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "九龙山水图卷",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《九龙山水图卷》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          9
+        ],
+        "creation_id": "creation:para_618578:0:36:3:9",
+        "artwork_id": "artwork:黄宾虹:1935:黄宾虹题跋《九龙山水图卷》",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_618578:0:36",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_618578:0:36",
+            "para_id": "para_618578",
+            "page": 417,
+            "raw_start": 618286,
+            "raw_end": 618296,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "北流萝村陈柱尊山屋图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为陈柱作《北流萝村陈柱尊山屋图》",
+        "clause_span": [
+          0,
+          16
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          15
+        ],
+        "creation_id": "creation:para_618901:0:17:5:15",
+        "artwork_id": "artwork:黄宾虹:1935:北流萝村陈柱尊山屋图",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_618901:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_618901:0:17",
+            "para_id": "para_618901",
+            "page": 417,
+            "raw_start": 618609,
+            "raw_end": 618625,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "秋山烟树图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为马君武作《秋山烟树图》",
+        "clause_span": [
+          0,
+          12
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          11
+        ],
+        "creation_id": "creation:para_619234:0:13:6:11",
+        "artwork_id": "artwork:黄宾虹:1935:秋山烟树图",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_619234:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_619234:0:13",
+            "para_id": "para_619234",
+            "page": 417,
+            "raw_start": 618942,
+            "raw_end": 618954,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "秋山烟树图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《秋山烟树图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_619248:0:46:3:8",
+        "artwork_id": "artwork:黄宾虹:1935:黄宾虹题跋《秋山烟树图》",
+        "creator_id": "黄宾虹",
+        "year": 1935,
+        "event_id": "para_619248:0:46",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_619248:0:46",
+            "para_id": "para_619248",
+            "page": 418,
+            "raw_start": 618956,
+            "raw_end": 618965,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "青山浮云图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为黄文征作《青山浮云图》",
+        "clause_span": [
+          3,
+          15
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          14
+        ],
+        "creation_id": "creation:para_640456:0:16:9:14",
+        "artwork_id": "artwork:黄宾虹:1936:青山浮云图",
+        "creator_id": "黄宾虹",
+        "year": 1936,
+        "event_id": "para_640456:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_640456:0:16",
+            "para_id": "para_640456",
+            "page": 432,
+            "raw_start": 640167,
+            "raw_end": 640179,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "海山揽胜图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为王季原作《海山揽胜图》",
+        "clause_span": [
+          0,
+          12
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          11
+        ],
+        "creation_id": "creation:para_640583:0:30:6:11",
+        "artwork_id": "artwork:黄宾虹:1936:海山揽胜图",
+        "creator_id": "黄宾虹",
+        "year": 1936,
+        "event_id": "para_640583:0:30",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_640583:0:30",
+            "para_id": "para_640583",
+            "page": 433,
+            "raw_start": 640291,
+            "raw_end": 640303,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "海山揽胜图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《海山揽胜图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_640614:0:80:3:8",
+        "artwork_id": "artwork:黄宾虹:1936:黄宾虹题跋《海山揽胜图》",
+        "creator_id": "黄宾虹",
+        "year": 1936,
+        "event_id": "para_640614:0:80",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_640614:0:80",
+            "para_id": "para_640614",
+            "page": 433,
+            "raw_start": 640322,
+            "raw_end": 640331,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "横槎江上图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为罗复堪作《横槎江上图》",
+        "clause_span": [
+          0,
+          12
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          11
+        ],
+        "creation_id": "creation:para_644934:0:13:6:11",
+        "artwork_id": "artwork:黄宾虹:1936:横槎江上图",
+        "creator_id": "黄宾虹",
+        "year": 1936,
+        "event_id": "para_644934:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_644934:0:13",
+            "para_id": "para_644934",
+            "page": 436,
+            "raw_start": 644642,
+            "raw_end": 644654,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "清僧元济山水图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "跋",
+        "clause": "跋《清僧元济山水图》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          9
+        ],
+        "creation_id": "creation:para_645003:0:129:2:9",
+        "artwork_id": "artwork:黄宾虹:1936:黄宾虹题跋《清僧元济山水图》",
+        "creator_id": "黄宾虹",
+        "year": 1936,
+        "event_id": "para_645003:0:129",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_645003:0:129",
+            "para_id": "para_645003",
+            "page": 436,
+            "raw_start": 644711,
+            "raw_end": 644721,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "寒月行窝图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为蔡守作《寒月行窝图》",
+        "clause_span": [
+          5,
+          16
+        ],
+        "action_span": [
+          8,
+          9
+        ],
+        "title_span": [
+          10,
+          15
+        ],
+        "creation_id": "creation:para_660590:0:17:10:15",
+        "artwork_id": "artwork:黄宾虹:1937:寒月行窝图",
+        "creator_id": "黄宾虹",
+        "year": 1937,
+        "event_id": "para_660590:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_660590:0:17",
+            "para_id": "para_660590",
+            "page": 446,
+            "raw_start": 660303,
+            "raw_end": 660314,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "城南草堂勘书图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为王叔平作《城南草堂勘书图》",
+        "clause_span": [
+          2,
+          16
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          15
+        ],
+        "creation_id": "creation:para_662223:0:17:8:15",
+        "artwork_id": "artwork:黄宾虹:1937:城南草堂勘书图",
+        "creator_id": "黄宾虹",
+        "year": 1937,
+        "event_id": "para_662223:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_662223:0:17",
+            "para_id": "para_662223",
+            "page": 447,
+            "raw_start": 661933,
+            "raw_end": 661947,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "柏园图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "绘",
+        "clause": "为许承尧绘《柏园图》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          9
+        ],
+        "creation_id": "creation:para_672381:0:11:6:9",
+        "artwork_id": "artwork:黄宾虹:1937:柏园图",
+        "creator_id": "黄宾虹",
+        "year": 1937,
+        "event_id": "para_672381:0:11",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_672381:0:11",
+            "para_id": "para_672381",
+            "page": 455,
+            "raw_start": 672089,
+            "raw_end": 672099,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "碧峰禅师山水图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "跋",
+        "clause": "跋《碧峰禅师山水图》卷",
+        "clause_span": [
+          0,
+          11
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          9
+        ],
+        "creation_id": "creation:para_677305:0:408:2:9",
+        "artwork_id": "artwork:黄宾虹:1937:黄宾虹题跋《碧峰禅师山水图》",
+        "creator_id": "黄宾虹",
+        "year": 1937,
+        "event_id": "para_677305:0:408",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_677305:0:408",
+            "para_id": "para_677305",
+            "page": 458,
+            "raw_start": 677013,
+            "raw_end": 677024,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "黄山纪游图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《黄山纪游图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_677761:0:45:3:8",
+        "artwork_id": "artwork:黄宾虹:1937:黄宾虹题跋《黄山纪游图》",
+        "creator_id": "黄宾虹",
+        "year": 1937,
+        "event_id": "para_677761:0:45",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_677761:0:45",
+            "para_id": "para_677761",
+            "page": 458,
+            "raw_start": 677469,
+            "raw_end": 677478,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "说蝶",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《说蝶》",
+        "clause_span": [
+          0,
+          5
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          4
+        ],
+        "creation_id": "creation:para_678744:0:23:2:4",
+        "artwork_id": "artwork:黄宾虹:1938:说蝶",
+        "creator_id": "黄宾虹",
+        "year": 1938,
+        "event_id": "para_678744:0:23",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_678744:0:23",
+            "para_id": "para_678744",
+            "page": 459,
+            "raw_start": 678452,
+            "raw_end": 678457,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "春明馆看花图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《春明馆看花图》卷寄赠许承尧",
+        "clause_span": [
+          2,
+          17
+        ],
+        "action_span": [
+          2,
+          3
+        ],
+        "title_span": [
+          4,
+          10
+        ],
+        "creation_id": "creation:para_682303:0:18:4:10",
+        "artwork_id": "artwork:黄宾虹:1938:春明馆看花图",
+        "creator_id": "黄宾虹",
+        "year": 1938,
+        "event_id": "para_682303:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_682303:0:18",
+            "para_id": "para_682303",
+            "page": 461,
+            "raw_start": 682013,
+            "raw_end": 682028,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "金华洞风景",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为作《金华洞风景》",
+        "clause_span": [
+          24,
+          33
+        ],
+        "action_span": [
+          25,
+          26
+        ],
+        "title_span": [
+          27,
+          32
+        ],
+        "creation_id": "creation:para_686248:0:34:27:32",
+        "artwork_id": "artwork:黄宾虹:1938:金华洞风景",
+        "creator_id": "黄宾虹",
+        "year": 1938,
+        "event_id": "para_686248:0:34",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_686248:0:34",
+            "para_id": "para_686248",
+            "page": 464,
+            "raw_start": 685980,
+            "raw_end": 685989,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "金华洞风景",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《金华洞风景》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_686490:0:145:3:8",
+        "artwork_id": "artwork:黄宾虹:1938:黄宾虹题跋《金华洞风景》",
+        "creator_id": "黄宾虹",
+        "year": 1938,
+        "event_id": "para_686490:0:145",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_686490:0:145",
+            "para_id": "para_686490",
+            "page": 464,
+            "raw_start": 686198,
+            "raw_end": 686207,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "宋故行宫图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为陈柱作《宋故行宫图》",
+        "clause_span": [
+          2,
+          13
+        ],
+        "action_span": [
+          5,
+          6
+        ],
+        "title_span": [
+          7,
+          12
+        ],
+        "creation_id": "creation:para_688367:0:14:7:12",
+        "artwork_id": "artwork:黄宾虹:1938:宋故行宫图",
+        "creator_id": "黄宾虹",
+        "year": 1938,
+        "event_id": "para_688367:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_688367:0:14",
+            "para_id": "para_688367",
+            "page": 466,
+            "raw_start": 687996,
+            "raw_end": 688007,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "黄山图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为张翰飞作《黄山图》",
+        "clause_span": [
+          3,
+          13
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          12
+        ],
+        "creation_id": "creation:para_688452:0:14:9:12",
+        "artwork_id": "artwork:黄宾虹:1938:黄山图",
+        "creator_id": "黄宾虹",
+        "year": 1938,
+        "event_id": "para_688452:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_688452:0:14",
+            "para_id": "para_688452",
+            "page": 466,
+            "raw_start": 688082,
+            "raw_end": 688092,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "仿倪云林图册",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为陈柱尊作《仿倪云林图册》",
+        "clause_span": [
+          5,
+          18
+        ],
+        "action_span": [
+          9,
+          10
+        ],
+        "title_span": [
+          11,
+          17
+        ],
+        "creation_id": "creation:para_692127:0:19:11:17",
+        "artwork_id": "artwork:黄宾虹:1939:仿倪云林图册",
+        "creator_id": "黄宾虹",
+        "year": 1939,
+        "event_id": "para_692127:0:19",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_692127:0:19",
+            "para_id": "para_692127",
+            "page": 468,
+            "raw_start": 691759,
+            "raw_end": 691772,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "缘山堂",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为其及友人作《缘山堂》、《息茶庵》、《留今翠轩》诸图",
+        "clause_span": [
+          8,
+          34
+        ],
+        "action_span": [
+          13,
+          14
+        ],
+        "title_span": [
+          15,
+          18
+        ],
+        "creation_id": "creation:para_695556:0:35:15:18",
+        "artwork_id": "artwork:黄宾虹:1939:缘山堂",
+        "creator_id": "黄宾虹",
+        "year": 1939,
+        "event_id": "para_695556:0:35",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_695556:0:35",
+            "para_id": "para_695556",
+            "page": 470,
+            "raw_start": 695191,
+            "raw_end": 695217,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "息茶庵",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为其及友人作《缘山堂》、《息茶庵》、《留今翠轩》诸图",
+        "clause_span": [
+          8,
+          34
+        ],
+        "action_span": [
+          13,
+          14
+        ],
+        "title_span": [
+          21,
+          24
+        ],
+        "creation_id": "creation:para_695556:0:35:21:24",
+        "artwork_id": "artwork:黄宾虹:1939:息茶庵",
+        "creator_id": "黄宾虹",
+        "year": 1939,
+        "event_id": "para_695556:0:35",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_695556:0:35",
+            "para_id": "para_695556",
+            "page": 470,
+            "raw_start": 695191,
+            "raw_end": 695217,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "留今翠轩",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为其及友人作《缘山堂》、《息茶庵》、《留今翠轩》诸图",
+        "clause_span": [
+          8,
+          34
+        ],
+        "action_span": [
+          13,
+          14
+        ],
+        "title_span": [
+          27,
+          31
+        ],
+        "creation_id": "creation:para_695556:0:35:27:31",
+        "artwork_id": "artwork:黄宾虹:1939:留今翠轩",
+        "creator_id": "黄宾虹",
+        "year": 1939,
+        "event_id": "para_695556:0:35",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_695556:0:35",
+            "para_id": "para_695556",
+            "page": 470,
+            "raw_start": 695191,
+            "raw_end": 695217,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "息茶庵图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《息茶庵图》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_696233:0:83:3:7",
+        "artwork_id": "artwork:黄宾虹:1939:黄宾虹题跋《息茶庵图》",
+        "creator_id": "黄宾虹",
+        "year": 1939,
+        "event_id": "para_696233:0:83",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_696233:0:83",
+            "para_id": "para_696233",
+            "page": 471,
+            "raw_start": 695860,
+            "raw_end": 695868,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "峨嵋山图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为黄居素作《峨嵋山图》长卷",
+        "clause_span": [
+          2,
+          15
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          12
+        ],
+        "creation_id": "creation:para_696371:0:16:8:12",
+        "artwork_id": "artwork:黄宾虹:1939:峨嵋山图",
+        "creator_id": "黄宾虹",
+        "year": 1939,
+        "event_id": "para_696371:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_696371:0:16",
+            "para_id": "para_696371",
+            "page": 471,
+            "raw_start": 696000,
+            "raw_end": 696013,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "东涯老屋图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为其伯父张伯英作《东涯老屋图》",
+        "clause_span": [
+          7,
+          22
+        ],
+        "action_span": [
+          14,
+          15
+        ],
+        "title_span": [
+          16,
+          21
+        ],
+        "creation_id": "creation:para_696836:0:23:16:21",
+        "artwork_id": "artwork:黄宾虹:1939:东涯老屋图",
+        "creator_id": "黄宾虹",
+        "year": 1939,
+        "event_id": "para_696836:0:23",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_696836:0:23",
+            "para_id": "para_696836",
+            "page": 471,
+            "raw_start": 696470,
+            "raw_end": 696485,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "陈继儒晚香堂集诗意图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "写",
+        "clause": "写《陈继儒晚香堂集诗意图》",
+        "clause_span": [
+          3,
+          16
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          15
+        ],
+        "creation_id": "creation:para_697750:0:17:5:15",
+        "artwork_id": "artwork:黄宾虹:1939:陈继儒晚香堂集诗意图",
+        "creator_id": "黄宾虹",
+        "year": 1939,
+        "event_id": "para_697750:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_697750:0:17",
+            "para_id": "para_697750",
+            "page": 472,
+            "raw_start": 697380,
+            "raw_end": 697393,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "双树居图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为杨铁夫作《双树居图》卷",
+        "clause_span": [
+          3,
+          15
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          13
+        ],
+        "creation_id": "creation:para_699394:0:16:9:13",
+        "artwork_id": "artwork:黄宾虹:1939:双树居图",
+        "creator_id": "黄宾虹",
+        "year": 1939,
+        "event_id": "para_699394:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_699394:0:16",
+            "para_id": "para_699394",
+            "page": 473,
+            "raw_start": 699024,
+            "raw_end": 699036,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "蒙山隐居图卷",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为何觉作《蒙山隐居图卷》",
+        "clause_span": [
+          7,
+          19
+        ],
+        "action_span": [
+          10,
+          11
+        ],
+        "title_span": [
+          12,
+          18
+        ],
+        "creation_id": "creation:para_707721:0:20:12:18",
+        "artwork_id": "artwork:黄宾虹:1940:蒙山隐居图卷",
+        "creator_id": "黄宾虹",
+        "year": 1940,
+        "event_id": "para_707721:0:20",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_707721:0:20",
+            "para_id": "para_707721",
+            "page": 478,
+            "raw_start": 707355,
+            "raw_end": 707367,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "松籁阁图卷",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为翁纫秋作《松籁阁图卷》",
+        "clause_span": [
+          2,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_709615:0:17:8:13",
+        "artwork_id": "artwork:黄宾虹:1940:松籁阁图卷",
+        "creator_id": "黄宾虹",
+        "year": 1940,
+        "event_id": "para_709615:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_709615:0:17",
+            "para_id": "para_709615",
+            "page": 479,
+            "raw_start": 709244,
+            "raw_end": 709256,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "山居清话图卷",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为翁纫秋以焦墨法作《山居清话图卷》、《松籁阁图卷》",
+        "clause_span": [
+          2,
+          27
+        ],
+        "action_span": [
+          10,
+          11
+        ],
+        "title_span": [
+          12,
+          18
+        ],
+        "creation_id": "creation:para_711716:0:28:12:18",
+        "artwork_id": "artwork:黄宾虹:1940:山居清话图卷",
+        "creator_id": "黄宾虹",
+        "year": 1940,
+        "event_id": "para_711716:0:28",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_711716:0:28",
+            "para_id": "para_711716",
+            "page": 481,
+            "raw_start": 711345,
+            "raw_end": 711370,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "松籁阁图卷",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为翁纫秋以焦墨法作《山居清话图卷》、《松籁阁图卷》",
+        "clause_span": [
+          2,
+          27
+        ],
+        "action_span": [
+          10,
+          11
+        ],
+        "title_span": [
+          21,
+          26
+        ],
+        "creation_id": "creation:para_711716:0:28:21:26",
+        "artwork_id": "artwork:黄宾虹:1940:松籁阁图卷",
+        "creator_id": "黄宾虹",
+        "year": 1940,
+        "event_id": "para_711716:0:28",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_711716:0:28",
+            "para_id": "para_711716",
+            "page": 481,
+            "raw_start": 711345,
+            "raw_end": 711370,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "松籁阁图卷",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《松籁阁图卷》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_711835:0:68:3:8",
+        "artwork_id": "artwork:黄宾虹:1940:黄宾虹题跋《松籁阁图卷》",
+        "creator_id": "黄宾虹",
+        "year": 1940,
+        "event_id": "para_711835:0:68",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_711835:0:68",
+            "para_id": "para_711835",
+            "page": 481,
+            "raw_start": 711462,
+            "raw_end": 711471,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "黄山写生册",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为黄居素作《黄山写生册》十二帧",
+        "clause_span": [
+          2,
+          17
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_712705:0:18:8:13",
+        "artwork_id": "artwork:黄宾虹:1940:黄山写生册",
+        "creator_id": "黄宾虹",
+        "year": 1940,
+        "event_id": "para_712705:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_712705:0:18",
+            "para_id": "para_712705",
+            "page": 482,
+            "raw_start": 712334,
+            "raw_end": 712349,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "林衡者诗意图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《林衡者诗意图》",
+        "clause_span": [
+          2,
+          11
+        ],
+        "action_span": [
+          2,
+          3
+        ],
+        "title_span": [
+          4,
+          10
+        ],
+        "creation_id": "creation:para_713005:0:12:4:10",
+        "artwork_id": "artwork:黄宾虹:1940:林衡者诗意图",
+        "creator_id": "黄宾虹",
+        "year": 1940,
+        "event_id": "para_713005:0:12",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_713005:0:12",
+            "para_id": "para_713005",
+            "page": 482,
+            "raw_start": 712634,
+            "raw_end": 712643,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "风雨勘诗图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为高燮作《风雨勘诗图》",
+        "clause_span": [
+          3,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_715000:0:28:8:13",
+        "artwork_id": "artwork:黄宾虹:1941:风雨勘诗图",
+        "creator_id": "黄宾虹",
+        "year": 1941,
+        "event_id": "para_715000:0:28",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_715000:0:28",
+            "para_id": "para_715000",
+            "page": 483,
+            "raw_start": 714630,
+            "raw_end": 714641,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "碧山草堂图卷",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为翁纫秋作《碧山草堂图卷》",
+        "clause_span": [
+          3,
+          16
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          15
+        ],
+        "creation_id": "creation:para_721630:0:17:9:15",
+        "artwork_id": "artwork:黄宾虹:1941:碧山草堂图卷",
+        "creator_id": "黄宾虹",
+        "year": 1941,
+        "event_id": "para_721630:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_721630:0:17",
+            "para_id": "para_721630",
+            "page": 488,
+            "raw_start": 721260,
+            "raw_end": 721273,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "家庆图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "题《家庆图》",
+        "clause_span": [
+          3,
+          9
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          8
+        ],
+        "creation_id": "creation:para_730111:0:16:5:8",
+        "artwork_id": "artwork:黄宾虹:1942:黄宾虹题跋《家庆图》",
+        "creator_id": "黄宾虹",
+        "year": 1942,
+        "event_id": "para_730111:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_730111:0:16",
+            "para_id": "para_730111",
+            "page": 493,
+            "raw_start": 729741,
+            "raw_end": 729747,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "家庆图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "题《家庆图》",
+        "clause_span": [
+          0,
+          6
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          5
+        ],
+        "creation_id": "creation:para_730128:0:165:2:5",
+        "artwork_id": "artwork:黄宾虹:1942:黄宾虹题跋《家庆图》",
+        "creator_id": "黄宾虹",
+        "year": 1942,
+        "event_id": "para_730128:0:165",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_730128:0:165",
+            "para_id": "para_730128",
+            "page": 493,
+            "raw_start": 729755,
+            "raw_end": 729761,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "杨铁厓诗意图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "以吴仲圭（镇）法作《杨铁厓诗意图》",
+        "clause_span": [
+          3,
+          20
+        ],
+        "action_span": [
+          11,
+          12
+        ],
+        "title_span": [
+          13,
+          19
+        ],
+        "creation_id": "creation:para_731386:0:21:13:19",
+        "artwork_id": "artwork:黄宾虹:1942:杨铁厓诗意图",
+        "creator_id": "黄宾虹",
+        "year": 1942,
+        "event_id": "para_731386:0:21",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_731386:0:21",
+            "para_id": "para_731386",
+            "page": 494,
+            "raw_start": 731016,
+            "raw_end": 731033,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "南山瑞霭图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "作《南山瑞霭图》祝黎母甘太夫人寿辰",
+        "clause_span": [
+          3,
+          20
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          10
+        ],
+        "creation_id": "creation:para_738877:0:21:5:10",
+        "artwork_id": "artwork:黄宾虹:1942:南山瑞霭图",
+        "creator_id": "黄宾虹",
+        "year": 1942,
+        "event_id": "para_738877:0:21",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_738877:0:21",
+            "para_id": "para_738877",
+            "page": 499,
+            "raw_start": 738507,
+            "raw_end": 738524,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "燕郊纪游图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《燕郊纪游图》",
+        "clause_span": [
+          3,
+          11
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          10
+        ],
+        "creation_id": "creation:para_739213:0:12:5:10",
+        "artwork_id": "artwork:黄宾虹:1942:燕郊纪游图",
+        "creator_id": "黄宾虹",
+        "year": 1942,
+        "event_id": "para_739213:0:12",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_739213:0:12",
+            "para_id": "para_739213",
+            "page": 499,
+            "raw_start": 738843,
+            "raw_end": 738851,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "李空同词意图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为黄公渚作《李空同词意图》",
+        "clause_span": [
+          3,
+          16
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          15
+        ],
+        "creation_id": "creation:para_739269:0:17:9:15",
+        "artwork_id": "artwork:黄宾虹:1942:李空同词意图",
+        "creator_id": "黄宾虹",
+        "year": 1942,
+        "event_id": "para_739269:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_739269:0:17",
+            "para_id": "para_739269",
+            "page": 499,
+            "raw_start": 738899,
+            "raw_end": 738912,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "李空同词意图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《李空同词意图》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          9
+        ],
+        "creation_id": "creation:para_739287:0:56:3:9",
+        "artwork_id": "artwork:黄宾虹:1942:黄宾虹题跋《李空同词意图》",
+        "creator_id": "黄宾虹",
+        "year": 1942,
+        "event_id": "para_739287:0:56",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_739287:0:56",
+            "para_id": "para_739287",
+            "page": 500,
+            "raw_start": 738914,
+            "raw_end": 738924,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "太湖帆影",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "作《太湖帆影》扇",
+        "clause_span": [
+          2,
+          10
+        ],
+        "action_span": [
+          2,
+          3
+        ],
+        "title_span": [
+          4,
+          8
+        ],
+        "creation_id": "creation:para_741380:0:11:4:8",
+        "artwork_id": "artwork:黄宾虹:1943:太湖帆影",
+        "creator_id": "黄宾虹",
+        "year": 1943,
+        "event_id": "para_741380:0:11",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_741380:0:11",
+            "para_id": "para_741380",
+            "page": 501,
+            "raw_start": 741009,
+            "raw_end": 741017,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "宋元明清书画家年表序",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为古物陈列所国画研究院学生郭味蕖作《宋元明清书画家年表序》",
+        "clause_span": [
+          2,
+          31
+        ],
+        "action_span": [
+          18,
+          19
+        ],
+        "title_span": [
+          20,
+          30
+        ],
+        "creation_id": "creation:para_741439:0:32:20:30",
+        "artwork_id": "artwork:黄宾虹:1943:宋元明清书画家年表序",
+        "creator_id": "黄宾虹",
+        "year": 1943,
+        "event_id": "para_741439:0:32",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_741439:0:32",
+            "para_id": "para_741439",
+            "page": 501,
+            "raw_start": 741068,
+            "raw_end": 741097,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "青城山",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "作《青城山》图册十二叶赠傅雷",
+        "clause_span": [
+          5,
+          19
+        ],
+        "action_span": [
+          5,
+          6
+        ],
+        "title_span": [
+          7,
+          10
+        ],
+        "creation_id": "creation:para_750480:0:20:7:10",
+        "artwork_id": "artwork:黄宾虹:1943:青城山",
+        "creator_id": "黄宾虹",
+        "year": 1943,
+        "event_id": "para_750480:0:20",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_750480:0:20",
+            "para_id": "para_750480",
+            "page": 507,
+            "raw_start": 750112,
+            "raw_end": 750126,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "万松峦翠图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为翁纫秋作《万松峦翠图》卷",
+        "clause_span": [
+          2,
+          15
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_760835:0:16:8:13",
+        "artwork_id": "artwork:黄宾虹:1943:万松峦翠图",
+        "creator_id": "黄宾虹",
+        "year": 1943,
+        "event_id": "para_760835:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_760835:0:16",
+            "para_id": "para_760835",
+            "page": 513,
+            "raw_start": 760464,
+            "raw_end": 760477,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "黄山松图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "作《黄山松图》祝许承尧七十寿",
+        "clause_span": [
+          3,
+          17
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          9
+        ],
+        "creation_id": "creation:para_761131:0:18:5:9",
+        "artwork_id": "artwork:黄宾虹:1944:黄山松图",
+        "creator_id": "黄宾虹",
+        "year": 1944,
+        "event_id": "para_761131:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_761131:0:18",
+            "para_id": "para_761131",
+            "page": 514,
+            "raw_start": 760761,
+            "raw_end": 760775,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "闲闲山庄图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为高燮作《闲闲山庄图》",
+        "clause_span": [
+          2,
+          13
+        ],
+        "action_span": [
+          5,
+          6
+        ],
+        "title_span": [
+          7,
+          12
+        ],
+        "creation_id": "creation:para_763595:0:14:7:12",
+        "artwork_id": "artwork:黄宾虹:1944:闲闲山庄图",
+        "creator_id": "黄宾虹",
+        "year": 1944,
+        "event_id": "para_763595:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_763595:0:14",
+            "para_id": "para_763595",
+            "page": 516,
+            "raw_start": 763224,
+            "raw_end": 763235,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "怀旧楼校书图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为姚光作《怀旧楼校书图》",
+        "clause_span": [
+          3,
+          15
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          14
+        ],
+        "creation_id": "creation:para_769509:0:16:8:14",
+        "artwork_id": "artwork:黄宾虹:1944:怀旧楼校书图",
+        "creator_id": "黄宾虹",
+        "year": 1944,
+        "event_id": "para_769509:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_769509:0:16",
+            "para_id": "para_769509",
+            "page": 519,
+            "raw_start": 769139,
+            "raw_end": 769151,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "画学臆谈",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《画学臆谈》",
+        "clause_span": [
+          3,
+          10
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          9
+        ],
+        "creation_id": "creation:para_770002:0:20:5:9",
+        "artwork_id": "artwork:黄宾虹:1944:画学臆谈",
+        "creator_id": "黄宾虹",
+        "year": 1944,
+        "event_id": "para_770002:0:20",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_770002:0:20",
+            "para_id": "para_770002",
+            "page": 520,
+            "raw_start": 769632,
+            "raw_end": 769639,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "画法臆谈·总论",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《画法臆谈·总论》",
+        "clause_span": [
+          6,
+          16
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          15
+        ],
+        "creation_id": "creation:para_772315:0:45:8:15",
+        "artwork_id": "artwork:黄宾虹:1944:画法臆谈·总论",
+        "creator_id": "黄宾虹",
+        "year": 1944,
+        "event_id": "para_772315:0:45",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_772315:0:45",
+            "para_id": "para_772315",
+            "page": 521,
+            "raw_start": 771948,
+            "raw_end": 771958,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "江淮纪游图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为秦更年作《江淮纪游图》",
+        "clause_span": [
+          2,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_781455:0:15:8:13",
+        "artwork_id": "artwork:黄宾虹:1944:江淮纪游图",
+        "creator_id": "黄宾虹",
+        "year": 1944,
+        "event_id": "para_781455:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_781455:0:15",
+            "para_id": "para_781455",
+            "page": 526,
+            "raw_start": 781084,
+            "raw_end": 781096,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "印存",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "为雪庐画社导师金禹民题《印存》",
+        "clause_span": [
+          2,
+          17
+        ],
+        "action_span": [
+          12,
+          13
+        ],
+        "title_span": [
+          14,
+          16
+        ],
+        "creation_id": "creation:para_781527:0:18:14:16",
+        "artwork_id": "artwork:黄宾虹:1944:黄宾虹题跋《印存》",
+        "creator_id": "黄宾虹",
+        "year": 1944,
+        "event_id": "para_781527:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_781527:0:18",
+            "para_id": "para_781527",
+            "page": 526,
+            "raw_start": 781156,
+            "raw_end": 781171,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "风雨楼图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "作《风雨楼图》横披寄赠邓实",
+        "clause_span": [
+          10,
+          23
+        ],
+        "action_span": [
+          10,
+          11
+        ],
+        "title_span": [
+          12,
+          16
+        ],
+        "creation_id": "creation:para_783255:0:24:12:16",
+        "artwork_id": "artwork:黄宾虹:1944:风雨楼图",
+        "creator_id": "黄宾虹",
+        "year": 1944,
+        "event_id": "para_783255:0:24",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_783255:0:24",
+            "para_id": "para_783255",
+            "page": 528,
+            "raw_start": 782892,
+            "raw_end": 782905,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "冰上鸿飞馆",
+        "action": "篆刻",
+        "genre": "篆刻",
+        "trigger": "刻",
+        "clause": "自刻“冰上鸿飞馆”闲章",
+        "clause_span": [
+          62,
+          73
+        ],
+        "action_span": [
+          63,
+          64
+        ],
+        "title_span": [
+          65,
+          70
+        ],
+        "creation_id": "creation:para_787429:0:79:65:70",
+        "artwork_id": "artwork:黄宾虹:1945:冰上鸿飞馆",
+        "creator_id": "黄宾虹",
+        "year": 1945,
+        "event_id": "para_787429:0:79",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_787429:0:79",
+            "para_id": "para_787429",
+            "page": 531,
+            "raw_start": 787118,
+            "raw_end": 787129,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "财神图",
+        "action": "作画",
+        "genre": "人物",
+        "trigger": "作",
+        "clause": "作《财神图》以讽刺贪官污吏",
+        "clause_span": [
+          3,
+          16
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          8
+        ],
+        "creation_id": "creation:para_788761:0:17:5:8",
+        "artwork_id": "artwork:黄宾虹:1945:财神图",
+        "creator_id": "黄宾虹",
+        "year": 1945,
+        "event_id": "para_788761:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_788761:0:17",
+            "para_id": "para_788761",
+            "page": 532,
+            "raw_start": 788391,
+            "raw_end": 788404,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "海印盦图卷",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为黄居素作《海印盦图卷》",
+        "clause_span": [
+          3,
+          15
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          14
+        ],
+        "creation_id": "creation:para_790594:0:16:9:14",
+        "artwork_id": "artwork:黄宾虹:1946:海印盦图卷",
+        "creator_id": "黄宾虹",
+        "year": 1946,
+        "event_id": "para_790594:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_790594:0:16",
+            "para_id": "para_790594",
+            "page": 533,
+            "raw_start": 790224,
+            "raw_end": 790236,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "萱花百合图",
+        "action": "作画",
+        "genre": "花鸟",
+        "trigger": "作",
+        "clause": "为孙会元宣和斋古玩铺开张作《萱花百合图》",
+        "clause_span": [
+          3,
+          23
+        ],
+        "action_span": [
+          15,
+          16
+        ],
+        "title_span": [
+          17,
+          22
+        ],
+        "creation_id": "creation:para_790850:0:24:17:22",
+        "artwork_id": "artwork:黄宾虹:1946:萱花百合图",
+        "creator_id": "黄宾虹",
+        "year": 1946,
+        "event_id": "para_790850:0:24",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_790850:0:24",
+            "para_id": "para_790850",
+            "page": 533,
+            "raw_start": 790480,
+            "raw_end": 790500,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "蜀游山水",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《蜀游山水》",
+        "clause_span": [
+          0,
+          8
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          7
+        ],
+        "creation_id": "creation:para_794064:0:128:3:7",
+        "artwork_id": "artwork:黄宾虹:1946:黄宾虹题跋《蜀游山水》",
+        "creator_id": "黄宾虹",
+        "year": 1946,
+        "event_id": "para_794064:0:128",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_794064:0:128",
+            "para_id": "para_794064",
+            "page": 536,
+            "raw_start": 793691,
+            "raw_end": 793699,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "挹翠阁图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为澳门吴鸣医生作《挹翠阁图》",
+        "clause_span": [
+          3,
+          17
+        ],
+        "action_span": [
+          10,
+          11
+        ],
+        "title_span": [
+          12,
+          16
+        ],
+        "creation_id": "creation:para_798549:0:18:12:16",
+        "artwork_id": "artwork:黄宾虹:1946:挹翠阁图",
+        "creator_id": "黄宾虹",
+        "year": 1946,
+        "event_id": "para_798549:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_798549:0:18",
+            "para_id": "para_798549",
+            "page": 539,
+            "raw_start": 798179,
+            "raw_end": 798193,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "武彝九曲图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为苏干英作《武彝九曲图》",
+        "clause_span": [
+          2,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_801257:0:15:8:13",
+        "artwork_id": "artwork:黄宾虹:1947:武彝九曲图",
+        "creator_id": "黄宾虹",
+        "year": 1947,
+        "event_id": "para_801257:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_801257:0:15",
+            "para_id": "para_801257",
+            "page": 541,
+            "raw_start": 800886,
+            "raw_end": 800898,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "秋江冷艳图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为许士骐作《秋江冷艳图》",
+        "clause_span": [
+          0,
+          12
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          11
+        ],
+        "creation_id": "creation:para_812460:0:13:6:11",
+        "artwork_id": "artwork:黄宾虹:1947:秋江冷艳图",
+        "creator_id": "黄宾虹",
+        "year": 1947,
+        "event_id": "para_812460:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_812460:0:13",
+            "para_id": "para_812460",
+            "page": 548,
+            "raw_start": 812087,
+            "raw_end": 812099,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "煮茗图",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "题",
+        "clause": "重题《煮茗图》",
+        "clause_span": [
+          3,
+          10
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          9
+        ],
+        "creation_id": "creation:para_812565:0:11:6:9",
+        "artwork_id": "artwork:黄宾虹:1947:黄宾虹题跋《煮茗图》",
+        "creator_id": "黄宾虹",
+        "year": 1947,
+        "event_id": "para_812565:0:11",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_812565:0:11",
+            "para_id": "para_812565",
+            "page": 549,
+            "raw_start": 812195,
+            "raw_end": 812202,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "杭堇浦画珠江景物册",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "跋",
+        "clause": "跋《杭堇浦画珠江景物册》",
+        "clause_span": [
+          0,
+          12
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          11
+        ],
+        "creation_id": "creation:para_812853:0:63:2:11",
+        "artwork_id": "artwork:黄宾虹:1947:黄宾虹题跋《杭堇浦画珠江景物册》",
+        "creator_id": "黄宾虹",
+        "year": 1947,
+        "event_id": "para_812853:0:63",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_812853:0:63",
+            "para_id": "para_812853",
+            "page": 549,
+            "raw_start": 812480,
+            "raw_end": 812492,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "桂林纪游册",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为粤友陈子和作《桂林纪游册》",
+        "clause_span": [
+          3,
+          17
+        ],
+        "action_span": [
+          9,
+          10
+        ],
+        "title_span": [
+          11,
+          16
+        ],
+        "creation_id": "creation:para_818766:0:18:11:16",
+        "artwork_id": "artwork:黄宾虹:1948:桂林纪游册",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_818766:0:18",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_818766:0:18",
+            "para_id": "para_818766",
+            "page": 553,
+            "raw_start": 818396,
+            "raw_end": 818410,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "桂林纪游册",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "跋",
+        "clause": "自跋《桂林纪游册》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          1,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_819134:0:196:3:8",
+        "artwork_id": "artwork:黄宾虹:1948:黄宾虹题跋《桂林纪游册》",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_819134:0:196",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_819134:0:196",
+            "para_id": "para_819134",
+            "page": 553,
+            "raw_start": 818761,
+            "raw_end": 818770,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "尘甸晴初图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为傅雷作《尘甸晴初图》册",
+        "clause_span": [
+          0,
+          12
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          10
+        ],
+        "creation_id": "creation:para_820459:0:13:5:10",
+        "artwork_id": "artwork:黄宾虹:1948:尘甸晴初图",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_820459:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_820459:0:13",
+            "para_id": "para_820459",
+            "page": 554,
+            "raw_start": 820086,
+            "raw_end": 820098,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "送米图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为汪聪作《送米图》卷",
+        "clause_span": [
+          4,
+          14
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          12
+        ],
+        "creation_id": "creation:para_821076:0:15:9:12",
+        "artwork_id": "artwork:黄宾虹:1948:送米图",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_821076:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_821076:0:15",
+            "para_id": "para_821076",
+            "page": 555,
+            "raw_start": 820707,
+            "raw_end": 820717,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "山溪泛舟图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为门生吴咏香作《山溪泛舟图》",
+        "clause_span": [
+          0,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_821237:0:31:8:13",
+        "artwork_id": "artwork:黄宾虹:1948:山溪泛舟图",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_821237:0:31",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_821237:0:31",
+            "para_id": "para_821237",
+            "page": 555,
+            "raw_start": 820864,
+            "raw_end": 820878,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "竹北栘图卷",
+        "action": "作画",
+        "genre": "花鸟",
+        "trigger": "作",
+        "clause": "作《竹北栘图卷》",
+        "clause_span": [
+          6,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_821328:0:15:8:13",
+        "artwork_id": "artwork:黄宾虹:1948:竹北栘图卷",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_821328:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_821328:0:15",
+            "para_id": "para_821328",
+            "page": 555,
+            "raw_start": 820961,
+            "raw_end": 820969,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "虞山纪游图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为余空我作《虞山纪游图》",
+        "clause_span": [
+          0,
+          12
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          11
+        ],
+        "creation_id": "creation:para_826783:0:13:6:11",
+        "artwork_id": "artwork:黄宾虹:1948:虞山纪游图",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_826783:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_826783:0:13",
+            "para_id": "para_826783",
+            "page": 559,
+            "raw_start": 826410,
+            "raw_end": 826422,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "水仙梅花图",
+        "action": "作画",
+        "genre": "花鸟",
+        "trigger": "作",
+        "clause": "为钱君匋作《水仙梅花图》横披",
+        "clause_span": [
+          0,
+          14
+        ],
+        "action_span": [
+          4,
+          5
+        ],
+        "title_span": [
+          6,
+          11
+        ],
+        "creation_id": "creation:para_826880:0:15:6:11",
+        "artwork_id": "artwork:黄宾虹:1948:水仙梅花图",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_826880:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_826880:0:15",
+            "para_id": "para_826880",
+            "page": 559,
+            "raw_start": 826507,
+            "raw_end": 826521,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "山水图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为吴康作《山水图》",
+        "clause_span": [
+          3,
+          12
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          11
+        ],
+        "creation_id": "creation:para_829212:0:13:8:11",
+        "artwork_id": "artwork:黄宾虹:1948:山水图",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_829212:0:13",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_829212:0:13",
+            "para_id": "para_829212",
+            "page": 560,
+            "raw_start": 828842,
+            "raw_end": 828851,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "湖山图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为舒国华作《湖山图》",
+        "clause_span": [
+          2,
+          12
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          11
+        ],
+        "creation_id": "creation:para_832414:0:23:8:11",
+        "artwork_id": "artwork:黄宾虹:1948:湖山图",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_832414:0:23",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_832414:0:23",
+            "para_id": "para_832414",
+            "page": 562,
+            "raw_start": 832043,
+            "raw_end": 832053,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "湖山图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《湖山图》",
+        "clause_span": [
+          0,
+          7
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          6
+        ],
+        "creation_id": "creation:para_832438:0:120:3:6",
+        "artwork_id": "artwork:黄宾虹:1948:黄宾虹题跋《湖山图》",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_832438:0:120",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_832438:0:120",
+            "para_id": "para_832438",
+            "page": 562,
+            "raw_start": 832065,
+            "raw_end": 832072,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "江南春树图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《江南春树图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_841244:0:125:3:8",
+        "artwork_id": "artwork:黄宾虹:1948:黄宾虹题跋《江南春树图》",
+        "creator_id": "黄宾虹",
+        "year": 1948,
+        "event_id": "para_841244:0:125",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_841244:0:125",
+            "para_id": "para_841244",
+            "page": 568,
+            "raw_start": 840871,
+            "raw_end": 840880,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "梅竹双清图",
+        "action": "题跋",
+        "genre": "花鸟",
+        "trigger": "自题",
+        "clause": "自题《梅竹双清图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_845807:0:95:3:8",
+        "artwork_id": "artwork:黄宾虹:1949:黄宾虹题跋《梅竹双清图》",
+        "creator_id": "黄宾虹",
+        "year": 1949,
+        "event_id": "para_845807:0:95",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_845807:0:95",
+            "para_id": "para_845807",
+            "page": 571,
+            "raw_start": 845434,
+            "raw_end": 845443,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "慈竹平安馆图",
+        "action": "题跋",
+        "genre": "花鸟",
+        "trigger": "自题",
+        "clause": "自题《慈竹平安馆图》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          9
+        ],
+        "creation_id": "creation:para_848030:0:89:3:9",
+        "artwork_id": "artwork:黄宾虹:1949:黄宾虹题跋《慈竹平安馆图》",
+        "creator_id": "黄宾虹",
+        "year": 1949,
+        "event_id": "para_848030:0:89",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_848030:0:89",
+            "para_id": "para_848030",
+            "page": 573,
+            "raw_start": 847657,
+            "raw_end": 847667,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "月轮楼校词图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为夏承焘作《月轮楼校词图》",
+        "clause_span": [
+          2,
+          15
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          14
+        ],
+        "creation_id": "creation:para_853683:0:16:8:14",
+        "artwork_id": "artwork:黄宾虹:1949:月轮楼校词图",
+        "creator_id": "黄宾虹",
+        "year": 1949,
+        "event_id": "para_853683:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_853683:0:16",
+            "para_id": "para_853683",
+            "page": 577,
+            "raw_start": 853312,
+            "raw_end": 853325,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "晓望图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为龙榆生作《晓望图》",
+        "clause_span": [
+          3,
+          13
+        ],
+        "action_span": [
+          7,
+          8
+        ],
+        "title_span": [
+          9,
+          12
+        ],
+        "creation_id": "creation:para_856880:0:14:9:12",
+        "artwork_id": "artwork:黄宾虹:1950:晓望图",
+        "creator_id": "黄宾虹",
+        "year": 1950,
+        "event_id": "para_856880:0:14",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_856880:0:14",
+            "para_id": "para_856880",
+            "page": 580,
+            "raw_start": 856510,
+            "raw_end": 856520,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "岁朝图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为老友秦曼青作《岁朝图》",
+        "clause_span": [
+          3,
+          15
+        ],
+        "action_span": [
+          9,
+          10
+        ],
+        "title_span": [
+          11,
+          14
+        ],
+        "creation_id": "creation:para_865269:0:16:11:14",
+        "artwork_id": "artwork:黄宾虹:1951:岁朝图",
+        "creator_id": "黄宾虹",
+        "year": 1951,
+        "event_id": "para_865269:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_865269:0:16",
+            "para_id": "para_865269",
+            "page": 586,
+            "raw_start": 864899,
+            "raw_end": 864911,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "湖山爽气图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "以在京所得古纸作《湖山爽气图》长卷",
+        "clause_span": [
+          2,
+          19
+        ],
+        "action_span": [
+          9,
+          10
+        ],
+        "title_span": [
+          11,
+          16
+        ],
+        "creation_id": "creation:para_872481:0:20:11:16",
+        "artwork_id": "artwork:黄宾虹:1951:湖山爽气图",
+        "creator_id": "黄宾虹",
+        "year": 1951,
+        "event_id": "para_872481:0:20",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_872481:0:20",
+            "para_id": "para_872481",
+            "page": 591,
+            "raw_start": 872110,
+            "raw_end": 872127,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "临安山色图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为刘作筹作《临安山色图》卷",
+        "clause_span": [
+          2,
+          15
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_872755:0:16:8:13",
+        "artwork_id": "artwork:黄宾虹:1951:临安山色图",
+        "creator_id": "黄宾虹",
+        "year": 1951,
+        "event_id": "para_872755:0:16",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_872755:0:16",
+            "para_id": "para_872755",
+            "page": 591,
+            "raw_start": 872384,
+            "raw_end": 872397,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "临安山色图卷",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《临安山色图卷》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          9
+        ],
+        "creation_id": "creation:para_872772:0:53:3:9",
+        "artwork_id": "artwork:黄宾虹:1951:黄宾虹题跋《临安山色图卷》",
+        "creator_id": "黄宾虹",
+        "year": 1951,
+        "event_id": "para_872772:0:53",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_872772:0:53",
+            "para_id": "para_872772",
+            "page": 591,
+            "raw_start": 872399,
+            "raw_end": 872409,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "山川卧游图",
+        "action": "题跋",
+        "genre": "山水",
+        "trigger": "自题",
+        "clause": "自题《山川卧游图》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_880227:0:109:3:8",
+        "artwork_id": "artwork:黄宾虹:1952:黄宾虹题跋《山川卧游图》",
+        "creator_id": "黄宾虹",
+        "year": 1952,
+        "event_id": "para_880227:0:109",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_880227:0:109",
+            "para_id": "para_880227",
+            "page": 596,
+            "raw_start": 879854,
+            "raw_end": 879863,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "耦耕堂遗址",
+        "action": "题跋",
+        "genre": "其他",
+        "trigger": "自题",
+        "clause": "自题《耦耕堂遗址》",
+        "clause_span": [
+          0,
+          9
+        ],
+        "action_span": [
+          0,
+          2
+        ],
+        "title_span": [
+          3,
+          8
+        ],
+        "creation_id": "creation:para_880337:0:62:3:8",
+        "artwork_id": "artwork:黄宾虹:1952:黄宾虹题跋《耦耕堂遗址》",
+        "creator_id": "黄宾虹",
+        "year": 1952,
+        "event_id": "para_880337:0:62",
+        "source_type": "HBH自撰",
+        "evidence": [
+          {
+            "event_id": "para_880337:0:62",
+            "para_id": "para_880337",
+            "page": 597,
+            "raw_start": 879964,
+            "raw_end": 879973,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "夔门秋色图",
+        "action": "作画",
+        "genre": "其他",
+        "trigger": "作",
+        "clause": "为李济深作《夔门秋色图》",
+        "clause_span": [
+          2,
+          14
+        ],
+        "action_span": [
+          6,
+          7
+        ],
+        "title_span": [
+          8,
+          13
+        ],
+        "creation_id": "creation:para_880963:0:15:8:13",
+        "artwork_id": "artwork:黄宾虹:1952:夔门秋色图",
+        "creator_id": "黄宾虹",
+        "year": 1952,
+        "event_id": "para_880963:0:15",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_880963:0:15",
+            "para_id": "para_880963",
+            "page": 597,
+            "raw_start": 880592,
+            "raw_end": 880604,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "画学篇",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《画学篇》分赠友好",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          0,
+          1
+        ],
+        "title_span": [
+          2,
+          5
+        ],
+        "creation_id": "creation:para_886312:0:11:2:5",
+        "artwork_id": "artwork:黄宾虹:1953:画学篇",
+        "creator_id": "黄宾虹",
+        "year": 1953,
+        "event_id": "para_886312:0:11",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_886312:0:11",
+            "para_id": "para_886312",
+            "page": 601,
+            "raw_start": 885939,
+            "raw_end": 885949,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "南岳山水图",
+        "action": "作画",
+        "genre": "山水",
+        "trigger": "作",
+        "clause": "为毛泽东主席作《南岳山水图》",
+        "clause_span": [
+          2,
+          16
+        ],
+        "action_span": [
+          8,
+          9
+        ],
+        "title_span": [
+          10,
+          15
+        ],
+        "creation_id": "creation:para_894827:0:17:10:15",
+        "artwork_id": "artwork:黄宾虹:1953:南岳山水图",
+        "creator_id": "黄宾虹",
+        "year": 1953,
+        "event_id": "para_894827:0:17",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_894827:0:17",
+            "para_id": "para_894827",
+            "page": 606,
+            "raw_start": 894456,
+            "raw_end": 894470,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "写作大纲",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "编",
+        "clause": "为写作编《写作大纲》",
+        "clause_span": [
+          0,
+          10
+        ],
+        "action_span": [
+          3,
+          4
+        ],
+        "title_span": [
+          5,
+          9
+        ],
+        "creation_id": "creation:para_896805:0:11:5:9",
+        "artwork_id": "artwork:黄宾虹:1954:写作大纲",
+        "creator_id": "黄宾虹",
+        "year": 1954,
+        "event_id": "para_896805:0:11",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_896805:0:11",
+            "para_id": "para_896805",
+            "page": 608,
+            "raw_start": 896432,
+            "raw_end": 896442,
+            "rule_id": "S1.72"
+          }
+        ]
+      },
+      {
+        "title": "论画长札",
+        "action": "著述",
+        "genre": "其他",
+        "trigger": "撰",
+        "clause": "撰《论画长札》寄赠",
+        "clause_span": [
+          10,
+          19
+        ],
+        "action_span": [
+          10,
+          11
+        ],
+        "title_span": [
+          12,
+          16
+        ],
+        "creation_id": "creation:para_909031:0:53:12:16",
+        "artwork_id": "artwork:黄宾虹:1954:论画长札",
+        "creator_id": "黄宾虹",
+        "year": 1954,
+        "event_id": "para_909031:0:53",
+        "source_type": "他人记述",
+        "evidence": [
+          {
+            "event_id": "para_909031:0:53",
+            "para_id": "para_909031",
+            "page": 616,
+            "raw_start": 908668,
+            "raw_end": 908677,
+            "rule_id": "S1.72"
+          }
+        ]
+      }
+    ]
+  },
+  "counts": {
+    "creations": 210,
+    "by_genre": {
+      "山水": 78,
+      "其他": 118,
+      "篆刻": 3,
+      "书法": 2,
+      "花鸟": 8,
+      "人物": 1
+    },
+    "by_action": {
+      "题跋": 60,
+      "作画": 129,
+      "出版": 1,
+      "著述": 16,
+      "篆刻": 2,
+      "书法": 2
+    }
+  },
+  "provenance": {
+    "converter": "zhconv:zh-hans",
+    "offsets": "codepoints",
+    "source": "raw_data/黄賓虹年譜黄賓虹年譜1.doc",
+    "document_id": "4852d435d119216dd9734756317e0f11cd5ae90c1c6311122cfba98ec1c9228a",
+    "layout_id": "0b76add48f04d262c47f3f5c6ce4c4327616a76802a1d89adc12eacfa775f854"
+  },
+  "issues": [
+    {
+      "reason": "missing_heading",
+      "after": 1902,
+      "before": 1904,
+      "year": 1903,
+      "cycle": "癸卯",
+      "evidence_spans": [
+        {
+          "event_id": "para_93390:0:28",
+          "para_id": "para_93390",
+          "page": 70,
+          "raw_start": 93408,
+          "raw_end": 93410,
+          "rule_id": "guangxu_cycle"
+        },
+        {
+          "event_id": "para_93419:0:185",
+          "para_id": "para_93419",
+          "page": 70,
+          "raw_start": 93593,
+          "raw_end": 93595,
+          "rule_id": "guangxu_cycle"
+        },
+        {
+          "event_id": "para_93622:0:47",
+          "para_id": "para_93622",
+          "page": 70,
+          "raw_start": 93658,
+          "raw_end": 93660,
+          "rule_id": "guangxu_cycle"
+        }
+      ],
+      "event_ids": [
+        "para_93390:0:28",
+        "para_93419:0:185",
+        "para_93606:0:15",
+        "para_93622:0:47",
+        "para_93670:0:20"
+      ]
+    }
+  ]
+}
